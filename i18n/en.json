@@ -1,8 +1,8 @@
 {
   "meta": {
-    "title": "Kotam — See where your mobile data goes",
-    "description": "Kotam tracks your mobile data on Android: plans, add-ons, rollover data and per-app usage. No internet permission, no ads, no account. Your data never leaves your phone.",
-    "og_alt": "Kotam logo with the line: See where your mobile data goes"
+    "title": "Kotam — Which apps use your mobile data?",
+    "description": "See how much mobile data each app uses on Android. Track your plan, add-ons and rollover data. Kotam has no ads, needs no account and has no internet permission.",
+    "og_alt": "The Kotam logo beside a card showing 12.3 GB of data left."
   },
   "nav": {
     "features": "Features",
@@ -16,12 +16,12 @@
   "cta": {
     "soon": "Coming soon on Google Play",
     "live": "Get it on Google Play",
-    "secondary": "See what it does"
+    "secondary": "Explore the features"
   },
   "hero": {
     "eyebrow": "Mobile data tracker for Android",
-    "title": "See where your <em>data</em> goes.",
-    "lead": "Your carrier tells you what’s left. Kotam shows you which app used it, on which day, from which plan — and none of it ever leaves your phone.",
+    "title": "Which apps use your <em>mobile data?</em>",
+    "lead": "Which app used the most data today? Will your allowance last until renewal? Kotam shows your daily usage and how much is left in each plan. Your usage history stays on your phone.",
     "chips": [
       "No internet permission",
       "No ads",
@@ -30,7 +30,7 @@
     ]
   },
   "mock": {
-    "alt": "Illustration of Kotam’s Summary screen: 12.3 GB left of 20 GB, renews in 9 days, daily budget 1.37 GB.",
+    "alt": "The Summary screen shows 12.3 GB left out of 20 GB, with 9 days until renewal and a daily budget of 1.37 GB.",
     "summary": "Summary",
     "period": "This period · Nov 1 – Nov 21",
     "left": "Data left",
@@ -56,10 +56,10 @@
       "Wi-Fi",
       "Plans"
     ],
-    "plans_alt": "Illustration of the Plans screen with a main plan, rollover data and a weekend add-on.",
+    "plans_alt": "The Plans screen shows a main plan, rollover data and a weekend add-on. Rollover data is in use.",
     "addons": "Add-ons",
     "rollover": "Rollover data",
-    "rollover_note": "Rolled over from last period · deleted at renewal",
+    "rollover_note": "From last period · expires at renewal",
     "in_use_badge": "In use",
     "rollover_fig": "1.2 GB / 3.00 GB",
     "rollover_left": "1.80 GB left",
@@ -69,7 +69,7 @@
     "addon_note": "Add-on · starts Saturday",
     "addon_fig": "0 B / 2.00 GB",
     "addon_left": "2.00 GB left",
-    "apps_alt": "Illustration of the Apps screen listing how much mobile data each app used this period.",
+    "apps_alt": "Video used the most mobile data this period at 3.1 GB, followed by social media at 1.9 GB.",
     "apps_title": "Apps",
     "filters": [
       "Mobile",
@@ -104,7 +104,7 @@
         "s": "Mobile 660 MB · Wi-Fi 6.3 GB"
       }
     ],
-    "wifi_alt": "Illustration of Wi-Fi usage split by network: Home, Office and Café.",
+    "wifi_alt": "Wi-Fi usage this period was 38.6 GB at home, 8.4 GB at the office and 1.2 GB at the café.",
     "nets": [
       {
         "n": "Home",
@@ -119,7 +119,7 @@
         "v": "1.2 GB"
       }
     ],
-    "surf_alt": "Illustration of the home-screen widget, the quick settings tile and the notification, each showing the data left.",
+    "surf_alt": "The widget and Quick Settings tile show 12.3 GB left. The sample notification says 80% of the main plan has been used.",
     "w_left": "left",
     "w_pct": "39%",
     "w_detail": "9 days · Main plan",
@@ -131,131 +131,131 @@
     "status_num": "12"
   },
   "where": {
-    "kicker": "Where it went",
-    "title": "“You have 12.3 GB left” is only half the story.",
-    "body": "Kotam reads the usage figures Android already keeps for every app and lines them up with your plan. You see what’s left — and exactly what ate the rest.",
-    "used": "Used this period",
+    "kicker": "Usage breakdown",
+    "title": "How much of your plan went to video?",
+    "body": "Kotam puts the usage Android records for each app alongside your total allowance. See how much went to video, social media and other apps, and how much you have left.",
+    "used": "Mobile data this period",
     "remaining": "Left",
     "remaining_v": "12.3 GB"
   },
   "features": {
     "kicker": "Features",
-    "title": "Everything about your quota, on one screen.",
+    "title": "Keep track of your plan and daily usage",
     "plans": {
-      "title": "Your plan, your add-ons, your rollover data",
-      "body": "Enter your main plan once. Add daily, weekly, gift or app-specific add-ons as you buy them. Kotam knows which one is being used right now and what each has left.",
+      "title": "Your main plan, add-ons and rollover data",
+      "body": "Set up your main plan once, then add daily, weekly, gift or app-specific packs as you get them. See which allowance you’re using and how much is left in each one.",
       "points": [
-        "<strong>Rollover data:</strong> what you didn’t use last period is added to this one — and you choose whether it’s spent first or last.",
-        "<strong>Days left and daily budget:</strong> how much you can use each day and still make it to renewal.",
-        "<strong>Run-out forecast:</strong> know early if you’ll run dry before the period ends."
+        "<strong>Rollover data.</strong> If your plan carries unused data into the next period, you can track it here. Choose whether to count it before or after your main allowance to match your plan.",
+        "<strong>Daily budget.</strong> See how many days are left until renewal and how much data you can use per day to make it last.",
+        "<strong>Run-out forecast.</strong> Find out whether your data is likely to last until renewal at your current pace."
       ]
     },
     "apps": {
-      "title": "Every app, every day",
-      "body": "See how much each app used on mobile and on Wi-Fi, and how much of that happened in the background. Tap any day on the chart to see what happened.",
+      "title": "What did each app use today?",
+      "body": "Check each app’s mobile and Wi-Fi usage, including how much mobile data it used in the background. Tap a day on the chart to see that day’s totals.",
       "points": [
-        "<strong>History from day one:</strong> Android hands over roughly the last 90 days, so charts don’t start empty.",
-        "<strong>Silent spenders:</strong> a list of apps you never opened that used data anyway."
+        "<strong>Usage history.</strong> When you first open Kotam, you can already see roughly 90 days of usage history from Android.",
+        "<strong>Apps you haven’t opened.</strong> See which apps used mobile data without you opening them in the last 14 days."
       ]
     },
     "wifi": {
-      "title": "Wi-Fi too, network by network",
-      "body": "Mobile data isn’t the only thing with a cap. Kotam counts Wi-Fi as well and can split it by network — home, office, a hotspot you share.",
+      "title": "See usage on each Wi-Fi network",
+      "body": "Check how much data you use on your home network, at the office or when connected to a phone’s hotspot.",
       "points": [
-        "<strong>Per-network totals</strong> with your own names for each network.",
-        "<strong>Optional network history</strong> that keeps recording while the app is closed. Off by default."
+        "<strong>Network names.</strong> Give each network a name you’ll recognize and see its total usage.",
+        "<strong>Network history.</strong> Turn this on to record which networks you connect to while Kotam is closed. It’s off by default."
       ]
     },
     "surfaces": {
-      "title": "The number you need, where you look",
-      "body": "You shouldn’t have to open an app to know how much data is left.",
+      "title": "Check your balance without opening Kotam",
+      "body": "Add a widget to your home screen or check how much data is left from the notification panel.",
       "points": [
-        "<strong>Home-screen widget:</strong> a small one for free, a larger one with today’s usage and daily budget in Pro.",
-        "<strong>Quick settings tile:</strong> data left, one swipe away.",
-        "<strong>Persistent notification:</strong> data left in the notification shade; Pro adds per-plan rows and the forecast.",
-        "<strong>Status-bar number (Pro):</strong> the gigabytes left, always visible at the top of the screen."
+        "The small <strong>home-screen widget</strong> is free. The medium widget in Pro also shows today’s usage and your daily budget.",
+        "Add the <strong>Quick Settings tile</strong> to see your remaining data when you open Quick Settings.",
+        "The <strong>persistent notification</strong> shows your remaining data. In Pro, expand it to see plan details and the run-out forecast.",
+        "The <strong>status bar counter (Pro)</strong> shows how many gigabytes you have left at the top of the screen."
       ]
     },
-    "grid_title": "And the details that make it stick",
+    "grid_title": "Alerts, usage history and backups",
     "grid": [
       {
-        "t": "Alerts before it’s gone",
-        "d": "A notification at 80% and 100% of a plan, and when your current pace will empty it before renewal."
+        "t": "Plan alerts",
+        "d": "Get a notification when you’ve used 80% or 100% of your allowance, or if your data is likely to run out before renewal."
       },
       {
         "t": "Limits per app and per network",
-        "d": "Set a mobile limit for one app or a cap for one Wi-Fi network and get told when it’s reached."
+        "d": "Set a mobile data limit for an app or a usage limit for a Wi-Fi network. Kotam alerts you when you reach it."
       },
       {
-        "t": "Sudden-spike alert",
-        "d": "Hear about it when an app suddenly starts using far more data than usual."
+        "t": "Usage spike alerts",
+        "d": "Get an alert when an app uses much more data than usual."
       },
       {
         "t": "Period history and plan advice",
-        "d": "Look back over past periods and see whether your plan is too big, too small or about right."
+        "d": "Look back at previous periods to see how well your plan fits your usage."
       },
       {
         "t": "Usage by hour",
-        "d": "A heat map of when your data is actually spent across the hours of the day."
+        "d": "See what time of day you use the most data on a heat map."
       },
       {
         "t": "Backup and CSV export",
-        "d": "Back up and restore by hand for free. Pro adds scheduled backups to a folder you pick, plus CSV export."
+        "d": "Manual backups and restores are free. With Pro, you can schedule backups to a folder you choose and export usage as a CSV file."
       }
     ]
   },
   "shots": {
     "kicker": "In the app",
-    "title": "Real screens, straight from the phone.",
-    "body": "No mock-ups: this is Kotam on Android, in light theme. Dark theme and Material You colours follow your phone.",
+    "title": "A look inside Kotam",
+    "body": "These screenshots show Kotam’s light theme on Android. You can also use dark theme, and Material You lets Kotam match your phone’s colors.",
     "summary": "Summary — what’s left, days to renewal and today’s budget",
-    "summary_alt": "Screenshot of Kotam’s Summary screen: data left in the period, days until renewal, daily budget, the plan in use, mobile and Wi-Fi totals and the daily usage chart.",
+    "summary_alt": "The Summary screen shows remaining data, days until renewal, daily budget and the plan in use. Below are mobile and Wi-Fi totals and a daily usage chart.",
     "plans": "Plans — main plan, add-ons and rollover data",
-    "plans_alt": "Screenshot of Kotam’s Plans screen: the main plan and the add-ons, each with its used and remaining data, and which one is in use."
+    "plans_alt": "The Plans screen shows how much data is used and left in each plan and marks the allowance currently in use."
   },
   "privacy": {
     "kicker": "Privacy",
-    "title": "It can’t send your data anywhere. Literally.",
-    "body": "Kotam doesn’t ask Android for the internet permission. Without it an app cannot open a network connection — so your usage history, your network names and your plans stay on your phone, and nobody else gets a copy. Not even us.",
+    "title": "Your usage history stays on your phone",
+    "body": "Kotam has no internet permission, so Android prevents it from connecting to the internet. Your usage history, Wi-Fi network names and plan details stay on your phone.",
     "facts": [
       {
         "t": "No internet permission",
-        "d": "The app cannot go online. This is enforced by Android, not promised by us."
+        "d": "Kotam can’t send your data to a server."
       },
       {
         "t": "No ads, no analytics",
-        "d": "No ad, analytics, crash-reporting or social components are built in."
+        "d": "Kotam has no ads or built-in analytics, crash reporting or social media tools."
       },
       {
         "t": "No account",
-        "d": "Nothing to sign up for, no e-mail to give, no profile to delete."
+        "d": "You can use Kotam without signing up or sharing an email address."
       },
       {
-        "t": "Your files, your choice",
-        "d": "Backups and CSV exports are written only to the place you choose."
+        "t": "Choose where to save your files",
+        "d": "Kotam saves backups and CSV files only to the location you choose."
       }
     ],
-    "perm_title": "What it asks for, and why",
+    "perm_title": "Which permissions does Kotam need?",
     "perms": [
       {
         "t": "Usage access — required",
-        "d": "To read the per-app data amounts Android keeps. Messages, screen content and browsing history are never read."
+        "d": "Usage access lets Kotam read the data totals Android records for each app. It doesn’t read your messages, screen content or browsing history."
       },
       {
         "t": "Location — optional",
-        "d": "Android only reveals the name of the connected Wi-Fi network to apps with this permission. It’s used to split usage by network; your GPS location is not taken or recorded."
+        "d": "This lets Kotam read the name of your Wi-Fi network and show usage by network. It never accesses or records your GPS location."
       },
       {
         "t": "Notifications — optional",
-        "d": "For plan alerts and the persistent notification."
+        "d": "This lets Kotam show plan alerts and the persistent notification."
       }
     ],
     "link": "Read the full privacy policy"
   },
   "pro": {
     "kicker": "Free & Pro",
-    "title": "Tracking is free. Convenience and analysis are Pro.",
-    "body": "Pro is a one-time purchase — no subscription. Try all of it free for 7 days; when the trial ends, nothing is deleted and the free version keeps working.",
+    "title": "Track your plan for free. Get detailed insights with Pro.",
+    "body": "Try all Pro features free for 7 days. If you want to keep them, pay once. When the trial ends, you keep your data and can carry on using the free version.",
     "free_title": "Free",
     "free_sub": "Everything you need to keep track",
     "free": [
@@ -273,15 +273,15 @@
     "pro_sub": "One-time purchase · 7-day free trial",
     "pro": [
       "Medium widget with today’s usage and daily budget",
-      "Detailed notification: plan rows, stats, forecast",
-      "Live gigabytes-left number in the status bar",
+      "Expanded notification with plan details, usage statistics and run-out forecast",
+      "Live remaining data in the status bar (GB)",
       "Period history and plan advice",
       "Usage by hour (heat map)",
-      "“Where did my quota go” breakdown",
+      "“Where did my data go?” breakdown",
       "Mobile limits per app",
       "Limits per Wi-Fi network",
-      "Sudden-spike alert",
-      "Comparison with your carrier’s figure",
+      "Usage spike alerts",
+      "Compare your remaining data with your carrier’s balance",
       "Correcting a past period",
       "Scheduled automatic backup",
       "CSV export"
@@ -290,31 +290,31 @@
   },
   "faq": {
     "kicker": "Questions",
-    "title": "Frequently asked",
+    "title": "Frequently asked questions",
     "items": [
       {
-        "q": "Will the numbers match my carrier’s?",
-        "a": "Closely, but not always exactly. Kotam’s figures are estimates built from the usage statistics Android keeps on your phone; your carrier measures on its own network and may round or time things differently. Treat your carrier’s figure as the final word for billing. In Pro you can enter the carrier’s figure and see how the two compare."
+        "q": "Why might Kotam and my carrier show different amounts?",
+        "a": "Kotam estimates your balance from the usage Android records on your phone. Your carrier measures usage on its network and may round differently or take readings at different times. Your carrier’s figures are used for billing. With Pro, you can enter your carrier’s balance to compare the two."
       },
       {
         "q": "Why does it need Usage access?",
-        "a": "Android only shows per-app data usage to apps you’ve granted Usage access. It’s the one required permission. It’s used to read data amounts and when apps were last opened — never messages, screen content or browsing history."
+        "a": "Usage access lets Kotam see how much data each app used and when it was last opened. It’s the only permission you have to grant. Kotam doesn’t read messages, screen content or browsing history."
       },
       {
         "q": "Why does it ask for location?",
-        "a": "Only to read the name of the Wi-Fi network you’re connected to — Android treats that name as location information. Your GPS location is not taken or recorded. The permission is optional: without it Wi-Fi is still counted in total, just not split by network."
+        "a": "Android treats the name of your Wi-Fi network as location information. Kotam needs permission to read that name. It never accesses or records your GPS location. If you skip this permission, you’ll still see total Wi-Fi usage without the breakdown by network."
       },
       {
-        "q": "Does it drain the battery?",
-        "a": "It isn’t designed to. Kotam reads statistics Android already collects instead of watching your traffic, and does its checks in short scheduled background runs. Instant Wi-Fi tracking, which keeps a service running, is optional."
+        "q": "How does Kotam affect battery life?",
+        "a": "To keep battery use low, Kotam reads statistics Android already collects and runs short, scheduled checks in the background. It doesn’t monitor your traffic. Only the optional Instant Wi-Fi tracking feature needs a continuously running service."
       },
       {
         "q": "How do I delete my data?",
-        "a": "Uninstall the app, or tap Apps → Kotam → Storage → Clear data in your phone’s settings. Everything is gone. Backup and CSV files you created are yours to delete. We have nothing to delete on our side, because no data ever reaches us."
+        "a": "Uninstall Kotam or go to Apps → Kotam → Storage in your phone’s settings and select Clear data. This removes the app’s stored data. Delete any backups or CSV files separately from the location where you saved them. Kotam sends us no data."
       },
       {
         "q": "Is Pro a subscription?",
-        "a": "No. Pro is a one-time purchase through Google Play, with a 7-day free trial you can start once. If you don’t buy, the free version keeps working and your settings are kept."
+        "a": "No. You can try Pro free for 7 days, once. If you want to keep it, make a one-time purchase on Google Play. Otherwise, your settings and the free features stay available."
       },
       {
         "q": "Which languages and phones are supported?",
@@ -324,17 +324,17 @@
   },
   "contact": {
     "title": "Questions or feedback?",
-    "body": "Kotam is made by an independent developer. Write to us — a person will read it."
+    "body": "I develop Kotam independently. If you have a question or a suggestion, you can email me directly."
   },
   "footer": {
-    "tagline": "Mobile data tracker for Android. Your data stays on your phone.",
+    "tagline": "Track mobile data on Android. Your usage history stays on your phone.",
     "privacy": "Privacy policy",
     "contact": "Contact",
     "rights": "Android and Google Play are trademarks of Google LLC."
   },
   "notfound": {
     "title": "Page not found",
-    "body": "This page doesn’t exist. Let’s get you back.",
+    "body": "We couldn’t find a page at this address. You can continue from the home page.",
     "home": "Go to the home page"
   }
 }

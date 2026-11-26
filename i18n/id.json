@@ -1,8 +1,8 @@
 {
   "meta": {
-    "title": "Kotam — Lihat ke mana kuota data seluler Anda pergi",
-    "description": "Kotam memantau data seluler di Android: paket utama, paket tambahan, akumulasi kuota, dan penggunaan per aplikasi. Tanpa izin internet, tanpa iklan, tanpa akun. Data Anda tidak pernah keluar dari ponsel.",
-    "og_alt": "Logo Kotam dengan kalimat: Lihat ke mana kuota data seluler Anda pergi"
+    "title": "Kotam — Aplikasi mana yang memakai kuota Anda?",
+    "description": "Lihat penggunaan data tiap aplikasi di Android. Pantau paket utama, paket tambahan, dan akumulasi kuota. Kotam tidak memerlukan izin internet atau akun dan tidak menampilkan iklan.",
+    "og_alt": "Logo Kotam di samping kartu yang menunjukkan sisa kuota 12,3 GB."
   },
   "nav": {
     "features": "Fitur",
@@ -16,12 +16,12 @@
   "cta": {
     "soon": "Segera hadir di Google Play",
     "live": "Dapatkan di Google Play",
-    "secondary": "Lihat fiturnya"
+    "secondary": "Jelajahi fitur"
   },
   "hero": {
     "eyebrow": "Pemantau data seluler untuk Android",
-    "title": "Lihat ke mana <em>kuota</em> Anda pergi.",
-    "lead": "Operator memberi tahu sisa kuota Anda. Kotam menunjukkan aplikasi mana yang memakainya, di hari apa, dan dari paket mana — tanpa satu pun data keluar dari ponsel Anda.",
+    "title": "Aplikasi mana yang memakai <em>kuota Anda?</em>",
+    "lead": "Aplikasi mana yang paling banyak memakai data hari ini? Apakah kuota Anda cukup sampai paket diperpanjang? Kotam menampilkan penggunaan harian dan sisa kuota tiap paket. Riwayat penggunaan tetap tersimpan di ponsel Anda.",
     "chips": [
       "Tanpa izin internet",
       "Tanpa iklan",
@@ -30,9 +30,9 @@
     ]
   },
   "mock": {
-    "alt": "Ilustrasi layar Ringkasan Kotam: sisa 12,3 GB dari 20 GB, diperpanjang dalam 9 hari, jatah harian 1,37 GB.",
+    "alt": "Layar Ringkasan menunjukkan sisa 12,3 GB dari 20 GB. Paket diperpanjang 9 hari lagi, dengan jatah harian 1,37 GB.",
     "summary": "Ringkasan",
-    "period": "Periode ini · 1 – 21 Nov",
+    "period": "Periode ini · 1–21 Nov",
     "left": "Sisa kuota",
     "renews_on": "Diperpanjang 1 Des",
     "amount": "12,3 GB",
@@ -56,10 +56,10 @@
       "Wi-Fi",
       "Paket"
     ],
-    "plans_alt": "Ilustrasi layar Paket dengan paket utama, akumulasi kuota, dan paket akhir pekan.",
+    "plans_alt": "Layar Paket menampilkan paket utama, akumulasi kuota, dan paket akhir pekan. Kuota dari periode sebelumnya sedang digunakan.",
     "addons": "Paket tambahan",
     "rollover": "Akumulasi kuota",
-    "rollover_note": "Sisa periode lalu · dihapus saat perpanjangan",
+    "rollover_note": "Sisa periode lalu · berlaku hingga perpanjangan",
     "in_use_badge": "Dipakai",
     "rollover_fig": "1,2 GB / 3,00 GB",
     "rollover_left": "Sisa 1,80 GB",
@@ -69,7 +69,7 @@
     "addon_note": "Paket tambahan · mulai Sabtu",
     "addon_fig": "0 B / 2,00 GB",
     "addon_left": "Sisa 2,00 GB",
-    "apps_alt": "Ilustrasi layar Aplikasi yang menampilkan pemakaian data seluler tiap aplikasi di periode ini.",
+    "apps_alt": "Aplikasi video memakai data seluler paling banyak pada periode ini, yaitu 3,1 GB, disusul media sosial dengan 1,9 GB.",
     "apps_title": "Aplikasi",
     "filters": [
       "Seluler",
@@ -104,7 +104,7 @@
         "s": "Seluler 660 MB · Wi-Fi 6,3 GB"
       }
     ],
-    "wifi_alt": "Ilustrasi penggunaan Wi-Fi per jaringan: Rumah, Kantor, dan Kafe.",
+    "wifi_alt": "Penggunaan Wi-Fi periode ini mencapai 38,6 GB di rumah, 8,4 GB di kantor, dan 1,2 GB di kafe.",
     "nets": [
       {
         "n": "Rumah",
@@ -119,7 +119,7 @@
         "v": "1,2 GB"
       }
     ],
-    "surf_alt": "Ilustrasi widget layar utama, ubin setelan cepat, dan notifikasi yang masing-masing menampilkan sisa kuota.",
+    "surf_alt": "Widget dan ubin setelan cepat menunjukkan sisa kuota 12,3 GB. Contoh notifikasi menunjukkan bahwa 80% kuota paket utama sudah terpakai.",
     "w_left": "tersisa",
     "w_pct": "39%",
     "w_detail": "9 hari · Paket utama",
@@ -131,133 +131,133 @@
     "status_num": "12"
   },
   "where": {
-    "kicker": "Ke mana perginya",
-    "title": "“Sisa kuota 12,3 GB” baru separuh cerita.",
-    "body": "Kotam membaca angka pemakaian yang memang sudah dicatat Android untuk setiap aplikasi, lalu mencocokkannya dengan paket Anda. Anda melihat sisa kuota — sekaligus apa saja yang menghabiskan sisanya.",
-    "used": "Terpakai di periode ini",
+    "kicker": "Rincian penggunaan",
+    "title": "Berapa GB kuota yang Anda pakai untuk menonton video?",
+    "body": "Kotam menampilkan penggunaan tiap aplikasi yang dicatat Android beserta total kuota paket Anda. Anda bisa melihat berapa banyak kuota yang terpakai untuk video, media sosial, dan aplikasi lain, serta berapa yang tersisa.",
+    "used": "Data seluler periode ini",
     "remaining": "Sisa",
     "remaining_v": "12,3 GB"
   },
   "features": {
     "kicker": "Fitur",
-    "title": "Semua tentang kuota Anda, dalam satu layar.",
+    "title": "Pantau paket dan penggunaan harian Anda",
     "plans": {
       "title": "Paket utama, paket tambahan, dan akumulasi kuota",
-      "body": "Masukkan paket utama sekali saja. Tambahkan paket harian, mingguan, bonus, atau khusus aplikasi setiap kali Anda membelinya. Kotam tahu paket mana yang sedang dipakai dan berapa sisa masing-masing.",
+      "body": "Masukkan paket utama sekali saja. Tambahkan paket harian, mingguan, bonus, atau paket khusus aplikasi saat Anda mendapatkannya. Kotam menunjukkan paket yang sedang terpakai dan sisa kuota masing-masing.",
       "points": [
-        "<strong>Akumulasi kuota:</strong> kuota yang tidak terpakai di periode lalu ditambahkan ke periode ini — dan Anda yang menentukan apakah dipakai lebih dulu atau terakhir.",
-        "<strong>Sisa hari dan jatah harian:</strong> berapa banyak yang bisa dipakai tiap hari agar cukup sampai perpanjangan.",
-        "<strong>Perkiraan kuota habis:</strong> tahu lebih awal jika kuota akan habis sebelum periode berakhir."
+        "<strong>Akumulasi kuota.</strong> Jika paket Anda mengizinkan sisa kuota dibawa ke periode berikutnya, Anda bisa memantaunya di Kotam. Sesuaikan urutan pemakaian dengan ketentuan paket Anda, sebelum atau sesudah kuota utama.",
+        "<strong>Jatah harian.</strong> Lihat berapa hari lagi paket diperpanjang dan berapa banyak kuota yang bisa Anda pakai per hari agar cukup sampai saat itu.",
+        "<strong>Perkiraan kuota habis.</strong> Periksa apakah sisa kuota akan cukup sampai perpanjangan jika pola penggunaan Anda tetap sama."
       ]
     },
     "apps": {
-      "title": "Setiap aplikasi, setiap hari",
-      "body": "Lihat berapa banyak data seluler dan Wi-Fi yang dipakai tiap aplikasi, dan berapa yang terpakai di latar belakang. Ketuk hari mana pun di grafik untuk melihat apa yang terjadi.",
+      "title": "Berapa banyak data yang dipakai tiap aplikasi?",
+      "body": "Periksa penggunaan data seluler dan Wi-Fi tiap aplikasi, termasuk jumlah data seluler yang terpakai di latar belakang. Ketuk salah satu hari pada grafik untuk melihat total penggunaan hari itu.",
       "points": [
-        "<strong>Riwayat sejak hari pertama:</strong> Android menyediakan sekitar 90 hari terakhir, jadi grafik tidak mulai dari kosong.",
-        "<strong>Pemakai diam-diam:</strong> daftar aplikasi yang tidak pernah Anda buka tetapi tetap memakai data."
+        "<strong>Riwayat penggunaan.</strong> Sejak pertama kali membuka Kotam, Anda dapat melihat sekitar 90 hari riwayat penggunaan yang sudah dicatat Android.",
+        "<strong>Aplikasi yang tidak Anda buka.</strong> Temukan aplikasi yang memakai data seluler meskipun tidak Anda buka selama 14 hari terakhir."
       ]
     },
     "wifi": {
-      "title": "Wi-Fi juga, per jaringan",
-      "body": "Bukan hanya data seluler yang punya batas. Kotam juga menghitung Wi-Fi dan bisa memisahkannya per jaringan — rumah, kantor, atau hotspot yang Anda bagikan.",
+      "title": "Lihat penggunaan di tiap jaringan Wi-Fi",
+      "body": "Periksa berapa banyak data yang Anda gunakan di rumah, di kantor, atau saat tersambung ke hotspot ponsel.",
       "points": [
-        "<strong>Total per jaringan</strong> dengan nama yang Anda tentukan sendiri.",
-        "<strong>Riwayat jaringan opsional</strong> yang tetap mencatat meski aplikasi ditutup. Nonaktif secara default."
+        "<strong>Nama jaringan.</strong> Beri tiap jaringan nama yang mudah Anda kenali, lalu lihat total penggunaan masing-masing.",
+        "<strong>Riwayat jaringan.</strong> Aktifkan fitur ini untuk mencatat jaringan yang Anda gunakan meski Kotam sedang ditutup. Fitur ini tidak aktif secara bawaan."
       ]
     },
     "surfaces": {
-      "title": "Angka yang Anda butuhkan, di tempat Anda melihat",
-      "body": "Anda tidak perlu membuka aplikasi hanya untuk tahu sisa kuota.",
+      "title": "Cek sisa kuota tanpa membuka Kotam",
+      "body": "Pasang widget di layar utama atau lihat sisa kuota langsung di panel notifikasi.",
       "points": [
-        "<strong>Widget layar utama:</strong> ukuran kecil gratis, ukuran lebih besar dengan pemakaian hari ini dan jatah harian di Pro.",
-        "<strong>Ubin setelan cepat:</strong> sisa kuota, cukup sekali geser.",
-        "<strong>Notifikasi tetap:</strong> sisa kuota di panel notifikasi; Pro menambahkan baris per paket dan perkiraan.",
-        "<strong>Angka di status bar (Pro):</strong> sisa gigabyte, selalu terlihat di bagian atas layar."
+        "<strong>Widget layar utama</strong> ukuran kecil tersedia gratis. Widget ukuran sedang di Pro juga menampilkan penggunaan hari ini dan jatah harian.",
+        "Tambahkan <strong>ubin setelan cepat</strong> agar sisa kuota terlihat saat Anda membuka panel setelan cepat.",
+        "<strong>Notifikasi tetap</strong> menampilkan sisa kuota. Dengan Pro, Anda bisa memperluas notifikasi untuk melihat rincian paket dan perkiraan kuota habis.",
+        "Dengan <strong>angka di status bar (Pro)</strong>, Anda bisa melihat sisa kuota dalam GB di bagian atas layar."
       ]
     },
-    "grid_title": "Dan detail yang membuatnya berguna setiap hari",
+    "grid_title": "Peringatan, riwayat penggunaan, dan cadangan",
     "grid": [
       {
-        "t": "Peringatan sebelum habis",
-        "d": "Notifikasi saat paket terpakai 80% dan 100%, serta saat laju pemakaian Anda akan menghabiskannya sebelum perpanjangan."
+        "t": "Peringatan kuota",
+        "d": "Anda mendapat notifikasi saat 80% atau 100% kuota sudah terpakai, atau jika kuota diperkirakan habis sebelum paket diperpanjang."
       },
       {
         "t": "Batas per aplikasi dan per jaringan",
-        "d": "Tetapkan batas data seluler untuk satu aplikasi atau batas untuk satu jaringan Wi-Fi, lalu dapatkan pemberitahuan saat tercapai."
+        "d": "Tetapkan batas data seluler untuk aplikasi tertentu atau batas penggunaan untuk satu jaringan Wi-Fi. Kotam memberi tahu Anda saat batas itu tercapai."
       },
       {
         "t": "Peringatan lonjakan penggunaan",
-        "d": "Ketahui saat sebuah aplikasi tiba-tiba memakai data jauh lebih banyak dari biasanya."
+        "d": "Anda mendapat peringatan jika suatu aplikasi memakai jauh lebih banyak data daripada biasanya."
       },
       {
         "t": "Riwayat periode dan saran paket",
-        "d": "Tinjau periode sebelumnya dan lihat apakah paket Anda terlalu besar, terlalu kecil, atau sudah pas."
+        "d": "Lihat penggunaan pada periode sebelumnya untuk menilai apakah kuota paket sudah sesuai dengan kebutuhan Anda."
       },
       {
         "t": "Penggunaan menurut waktu",
-        "d": "Peta panas yang menunjukkan di jam berapa kuota Anda benar-benar terpakai."
+        "d": "Peta panas menunjukkan jam-jam saat Anda paling banyak memakai data."
       },
       {
         "t": "Cadangan dan ekspor CSV",
-        "d": "Cadangkan dan pulihkan secara manual, gratis. Pro menambahkan pencadangan terjadwal ke folder pilihan Anda, plus ekspor CSV."
+        "d": "Anda bisa mencadangkan dan memulihkan data secara manual tanpa biaya. Dengan Pro, Anda dapat menjadwalkan pencadangan ke folder pilihan Anda dan mengekspor data penggunaan ke CSV."
       }
     ]
   },
   "shots": {
     "kicker": "Di aplikasi",
-    "title": "Layar asli, langsung dari ponsel.",
-    "body": "Bukan mock-up: inilah Kotam di Android, dalam tema terang. Tema gelap dan warna Material You mengikuti ponsel Anda.",
+    "title": "Tampilan Kotam di ponsel",
+    "body": "Cuplikan layar ini menampilkan Kotam dengan tema terang. Anda juga bisa memakai tema gelap. Dengan Material You, warna aplikasi menyesuaikan dengan warna tema ponsel Anda.",
     "summary": "Ringkasan — sisa kuota, hari menuju perpanjangan, dan jatah harian",
-    "summary_alt": "Tangkapan layar Ringkasan di Kotam: sisa kuota periode ini, hari menuju perpanjangan, jatah harian, paket yang sedang dipakai, total seluler dan Wi-Fi, serta grafik penggunaan harian.",
+    "summary_alt": "Layar Ringkasan menampilkan sisa kuota, jumlah hari hingga perpanjangan, jatah harian, dan paket yang sedang digunakan. Di bawahnya ada total penggunaan seluler dan Wi-Fi serta grafik harian.",
     "plans": "Paket — paket utama, paket tambahan, dan akumulasi kuota",
-    "plans_alt": "Tangkapan layar Paket di Kotam: paket utama dan paket tambahan, masing-masing dengan kuota terpakai dan sisanya, serta paket yang sedang dipakai."
+    "plans_alt": "Layar Paket menunjukkan kuota terpakai dan sisa kuota tiap paket. Paket yang sedang digunakan diberi tanda."
   },
   "privacy": {
     "kicker": "Privasi",
-    "title": "Kotam tidak bisa mengirim data Anda ke mana pun. Sungguh.",
-    "body": "Kotam tidak meminta izin internet ke Android. Tanpa izin itu, aplikasi tidak bisa membuka koneksi jaringan apa pun — jadi riwayat pemakaian, nama jaringan, dan paket Anda tetap di ponsel, dan tidak ada orang lain yang mendapat salinannya. Termasuk kami.",
+    "title": "Riwayat penggunaan tetap di ponsel Anda",
+    "body": "Kotam tidak memiliki izin internet sehingga Android mencegahnya terhubung ke internet. Riwayat penggunaan, nama jaringan Wi-Fi, dan rincian paket tersimpan di ponsel Anda.",
     "facts": [
       {
         "t": "Tanpa izin internet",
-        "d": "Aplikasi ini tidak bisa online. Ini dipastikan oleh Android, bukan sekadar janji kami."
+        "d": "Kotam tidak dapat mengirim data Anda ke server."
       },
       {
         "t": "Tanpa iklan, tanpa analitik",
-        "d": "Tidak ada komponen iklan, analitik, laporan error, atau media sosial di dalamnya."
+        "d": "Kotam tidak memuat iklan, alat analitik, pelaporan gangguan, atau komponen media sosial."
       },
       {
         "t": "Tanpa akun",
-        "d": "Tidak perlu daftar, tidak perlu email, tidak ada profil yang harus dihapus."
+        "d": "Anda dapat memakai Kotam tanpa mendaftar atau memberikan alamat email."
       },
       {
-        "t": "File Anda, pilihan Anda",
-        "d": "Cadangan dan ekspor CSV hanya disimpan di tempat yang Anda pilih."
+        "t": "Anda memilih lokasi penyimpanan",
+        "d": "Kotam hanya menyimpan cadangan dan file CSV di lokasi yang Anda pilih."
       }
     ],
-    "perm_title": "Izin apa saja yang diminta, dan mengapa",
+    "perm_title": "Izin apa yang diminta Kotam dan untuk apa?",
     "perms": [
       {
         "t": "Akses penggunaan — wajib",
-        "d": "Untuk membaca jumlah data per aplikasi yang dicatat Android. Pesan, isi layar, dan riwayat penjelajahan tidak pernah dibaca."
+        "d": "Akses penggunaan memungkinkan Kotam membaca jumlah data yang dicatat Android untuk tiap aplikasi. Kotam tidak membaca pesan, isi layar, atau riwayat penelusuran Anda."
       },
       {
         "t": "Lokasi — opsional",
-        "d": "Android hanya memberi tahu nama Wi-Fi yang terhubung kepada aplikasi dengan izin ini. Izin ini dipakai untuk memisahkan pemakaian per jaringan; lokasi GPS Anda tidak diambil atau dicatat."
+        "d": "Izin ini memungkinkan Kotam membaca nama Wi-Fi yang terhubung dan menampilkan penggunaan per jaringan. Kotam tidak mengakses atau mencatat lokasi GPS Anda."
       },
       {
         "t": "Notifikasi — opsional",
-        "d": "Untuk peringatan paket dan notifikasi tetap."
+        "d": "Kotam memerlukan izin ini untuk menampilkan peringatan paket dan notifikasi tetap."
       }
     ],
     "link": "Baca kebijakan privasi lengkap"
   },
   "pro": {
     "kicker": "Gratis & Pro",
-    "title": "Memantau itu gratis. Kemudahan dan analisis ada di Pro.",
-    "body": "Pro adalah pembelian sekali bayar — bukan langganan. Coba semuanya gratis selama 7 hari; saat masa uji coba berakhir, tidak ada yang dihapus dan versi gratis tetap berjalan.",
+    "title": "Pantau paket secara gratis, lihat analisis terperinci dengan Pro",
+    "body": "Coba semua fitur Pro gratis selama 7 hari. Jika ingin terus menggunakannya, Anda cukup membayar sekali. Saat uji coba berakhir, data tetap tersimpan dan versi gratis tetap bisa digunakan.",
     "free_title": "Gratis",
-    "free_sub": "Semua yang Anda perlukan untuk memantau",
+    "free_sub": "Fitur untuk memantau paket Anda",
     "free": [
       "Paket utama, paket tambahan, dan akumulasi kuota",
       "Sisa kuota, sisa hari, jatah harian, dan perkiraan kuota habis",
@@ -266,22 +266,22 @@
       "Widget kecil",
       "Ubin setelan cepat",
       "Notifikasi tetap dengan sisa kuota",
-      "Peringatan paket di 80% dan 100%",
+      "Peringatan saat 80% dan 100% kuota terpakai",
       "Cadangkan dan pulihkan secara manual"
     ],
     "pro_title": "Pro",
     "pro_sub": "Sekali bayar · uji coba gratis 7 hari",
     "pro": [
       "Widget sedang dengan pemakaian hari ini dan jatah harian",
-      "Notifikasi lengkap: baris paket, statistik, perkiraan",
-      "Angka sisa gigabyte langsung di status bar",
+      "Notifikasi terperinci dengan rincian paket, statistik penggunaan, dan perkiraan kuota habis",
+      "Sisa kuota terkini dalam GB di status bar",
       "Riwayat periode dan saran paket",
       "Penggunaan menurut waktu (peta panas)",
       "Rincian “Kuota saya terpakai untuk apa?”",
       "Batas data seluler per aplikasi",
       "Batas per jaringan Wi-Fi",
       "Peringatan lonjakan penggunaan",
-      "Perbandingan dengan angka dari operator",
+      "Perbandingan sisa kuota dengan catatan operator",
       "Koreksi periode sebelumnya",
       "Pencadangan otomatis terjadwal",
       "Ekspor CSV"
@@ -293,48 +293,48 @@
     "title": "Pertanyaan umum",
     "items": [
       {
-        "q": "Apakah angkanya akan sama dengan angka operator?",
-        "a": "Mendekati, tetapi tidak selalu persis. Angka Kotam adalah perkiraan dari statistik pemakaian yang disimpan Android di ponsel Anda; operator mengukur di jaringannya sendiri dan bisa membulatkan atau menghitung waktu secara berbeda. Untuk tagihan, angka operator yang berlaku. Di Pro, Anda bisa memasukkan angka operator dan membandingkan keduanya."
+        "q": "Mengapa sisa kuota di Kotam bisa berbeda dari catatan operator?",
+        "a": "Kotam memperkirakan sisa kuota berdasarkan penggunaan yang dicatat Android di ponsel Anda. Operator mengukur penggunaan di jaringannya sendiri dan mungkin membulatkan angka atau mencatatnya pada waktu yang berbeda. Tagihan mengacu pada catatan operator. Dengan Pro, Anda dapat memasukkan sisa kuota dari operator untuk membandingkan keduanya."
       },
       {
         "q": "Mengapa perlu akses penggunaan?",
-        "a": "Android hanya menampilkan pemakaian data per aplikasi kepada aplikasi yang Anda beri akses penggunaan. Ini satu-satunya izin wajib. Izin ini dipakai untuk membaca jumlah data dan kapan aplikasi terakhir dibuka — bukan pesan, isi layar, atau riwayat penjelajahan."
+        "a": "Akses penggunaan memungkinkan Kotam melihat berapa banyak data yang dipakai tiap aplikasi dan kapan terakhir kali aplikasi itu dibuka. Hanya izin ini yang wajib diberikan. Kotam tidak membaca pesan, isi layar, atau riwayat penelusuran Anda."
       },
       {
         "q": "Mengapa meminta izin lokasi?",
-        "a": "Hanya untuk membaca nama Wi-Fi yang sedang terhubung — Android menganggap nama itu sebagai informasi lokasi. Lokasi GPS Anda tidak diambil atau dicatat. Izin ini opsional: tanpanya, Wi-Fi tetap dihitung secara total, hanya tidak dipisahkan per jaringan."
+        "a": "Android menganggap nama jaringan Wi-Fi sebagai informasi lokasi. Kotam meminta izin untuk membaca nama tersebut tanpa mengakses atau mencatat lokasi GPS Anda. Jika Anda tidak memberi izin, total penggunaan Wi-Fi tetap terlihat, tetapi tidak dirinci per jaringan."
       },
       {
-        "q": "Apakah boros baterai?",
-        "a": "Tidak dirancang begitu. Kotam membaca statistik yang memang sudah dikumpulkan Android, bukan memantau lalu lintas data Anda, dan melakukan pengecekan dalam proses latar belakang yang singkat dan terjadwal. Pelacakan Wi-Fi instan, yang membuat layanan tetap berjalan, bersifat opsional."
+        "q": "Apa pengaruh Kotam terhadap daya tahan baterai?",
+        "a": "Untuk menghemat baterai, Kotam membaca statistik yang sudah dikumpulkan Android dan menjalankan pemeriksaan singkat secara berkala. Kotam tidak memantau lalu lintas data Anda. Hanya fitur opsional “Pantau Wi-Fi seketika” yang memerlukan layanan yang terus berjalan."
       },
       {
         "q": "Bagaimana cara menghapus data saya?",
-        "a": "Copot pemasangan aplikasi, atau di setelan ponsel ketuk Aplikasi → Kotam → Penyimpanan → Hapus data. Semuanya hilang. File cadangan dan CSV yang Anda buat adalah milik Anda untuk dihapus. Tidak ada yang perlu kami hapus, karena tidak ada data yang pernah sampai ke kami."
+        "a": "Hapus instalan Kotam atau buka Aplikasi → Kotam → Penyimpanan di setelan ponsel, lalu pilih “Hapus data”. Semua data yang tersimpan di aplikasi akan terhapus. Hapus file cadangan dan CSV secara terpisah dari lokasi penyimpanannya. Kotam tidak mengirimkan data Anda kepada kami."
       },
       {
-        "q": "Apakah Pro berlangganan?",
-        "a": "Tidak. Pro adalah pembelian sekali bayar melalui Google Play, dengan uji coba gratis 7 hari yang bisa dimulai sekali. Jika tidak membeli, versi gratis tetap berjalan dan setelan Anda tetap tersimpan."
+        "q": "Apakah Pro memerlukan langganan?",
+        "a": "Tidak. Anda bisa mencoba Pro gratis selama 7 hari sebanyak satu kali. Jika ingin tetap menggunakan Pro, Anda cukup membayar sekali melalui Google Play. Jika tidak membeli Pro, setelan Anda tetap tersimpan dan fitur gratis tetap dapat digunakan."
       },
       {
         "q": "Bahasa dan ponsel apa saja yang didukung?",
-        "a": "Kotam berjalan di Android 10 dan yang lebih baru. Aplikasi tersedia dalam bahasa Turki, Inggris, Jerman, Spanyol, Portugis Brasil, Indonesia, dan Hindi, dan Anda bisa memilih bahasa aplikasi terpisah dari bahasa ponsel."
+        "a": "Kotam dapat digunakan di Android 10 atau versi yang lebih baru. Pilihan bahasanya adalah bahasa Turki, Inggris, Jerman, Spanyol, Portugis Brasil, Indonesia, dan Hindi. Bahasa Kotam dapat diatur terpisah dari bahasa ponsel."
       }
     ]
   },
   "contact": {
     "title": "Ada pertanyaan atau masukan?",
-    "body": "Kotam dibuat oleh pengembang independen. Kirimi kami pesan — seseorang akan membacanya."
+    "body": "Saya mengembangkan Kotam secara independen. Jika Anda memiliki pertanyaan atau saran, silakan kirim email langsung kepada saya."
   },
   "footer": {
-    "tagline": "Pemantau data seluler untuk Android. Data Anda tetap di ponsel.",
+    "tagline": "Pantau data seluler Anda di Android. Riwayat penggunaan tetap tersimpan di ponsel Anda.",
     "privacy": "Kebijakan privasi",
     "contact": "Kontak",
     "rights": "Android dan Google Play adalah merek dagang Google LLC."
   },
   "notfound": {
     "title": "Halaman tidak ditemukan",
-    "body": "Halaman ini tidak ada. Mari kembali.",
+    "body": "Kami tidak menemukan halaman di alamat ini. Anda dapat melanjutkan dari beranda.",
     "home": "Ke beranda"
   }
 }
