@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gizlilik politikası · Privacy policy — Kotam</title>
+<meta name="description" content="Kotam’ın gizlilik politikası · Kotam’s privacy policy. İnternet izni yok; verilerin telefonundan çıkmaz. No internet permission; your data never leaves your phone.">
+<link rel="canonical" href="https://kotam.app/gizlilik/">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta name="theme-color" content="#fbfbff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1116" media="(prefers-color-scheme: dark)">
+<link rel="stylesheet" href="/assets/site.css?v=4c2eb4f3">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="/" aria-label="Kotam"><img src="/assets/logo.svg" alt="" width="34" height="34"><span>Kotam</span></a>
+  </div>
+</header>
+<main class="doc">
+<div class="wrap narrow">
+<nav class="jump" aria-label="Dil · Language"><a href="#tr" hreflang="tr">Türkçe</a><a href="#en" hreflang="en">English</a></nav>
+<!-- Policy text, copied unchanged from the app repo (docs/privacy/index.html). {{TARIH}} is filled from EFFECTIVE_DATE in build.py. -->
+<section id="tr" lang="tr">
+<h1>Gizlilik politikası</h1>
+<p class="meta">Kotam (Android) · Geliştirici: Muhammed Yekda Bilgin · Yürürlük tarihi: {{TARIH}}</p>
+
+<h2>Kısaca</h2>
+<p>Kotam, telefonundaki mobil ve Wi-Fi veri kullanımını gösterir. Uygulamanın <strong>internet izni yoktur</strong>: internete bağlanamaz, verilerini hiçbir sunucuya göndermez. Her şey yalnızca senin telefonunda saklanır. Reklam, analiz ya da hata raporu gönderen bir bileşen yoktur; geliştiriciye hiçbir veri ulaşmaz.</p>
+
+<h2>İzinler ve nedenleri</h2>
+<ul>
+<li><strong>Kullanım erişimi</strong> (<code>PACKAGE_USAGE_STATS</code>, zorunlu): Android’in tuttuğu, uygulama başına mobil ve Wi-Fi veri miktarlarını okumak için. Aynı izinle uygulamaların son açılış zamanı da okunur; yalnızca “açılmadı ama veri harcadı” listesi için kullanılır.</li>
+<li><strong>Konum</strong> (<code>ACCESS_FINE_LOCATION</code>, <code>ACCESS_COARSE_LOCATION</code>, isteğe bağlı): Android, bağlı olduğun Wi-Fi ağının adını (SSID) ve erişim noktasının kimliğini (BSSID) yalnızca konum izni olan uygulamalara verir. Uygulama bunları kullanımı ağ ağ ayırmak için okur. GPS konumun alınmaz, kaydedilmez. İzin vermezsen Wi-Fi toplamı yine sayılır, yalnızca ağ adları görünmez.</li>
+<li><strong>Arka planda konum</strong> (<code>ACCESS_BACKGROUND_LOCATION</code>, isteğe bağlı): yalnızca uygulamada “Wi-Fi ağ geçmişi”ni açarsan, ayrı bir açıklamayla istenir; uygulama kapalıyken bağlandığın ağların adını kaydetmek içindir. Varsayılan olarak kapalıdır ve istediğin zaman geri alınabilir.</li>
+<li><strong>Bildirimler</strong> (<code>POST_NOTIFICATIONS</code>): paket uyarıları, dönem özeti ve isteğe bağlı kalıcı bildirim için.</li>
+<li><strong>Ön plan servisi</strong> (<code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_SPECIAL_USE</code>): “Anlık Wi-Fi takibi” açıkken (kalıcı bildirim ve Wi-Fi ağ geçmişiyle birlikte) Wi-Fi bağlantılarının başlangıç ve bitişini anında kaydetmek için.</li>
+<li><strong>Ağ durumu</strong> (<code>ACCESS_NETWORK_STATE</code>, <code>ACCESS_WIFI_STATE</code>): bağlantının mobil mi Wi-Fi mı olduğunu görmek için.</li>
+<li><strong>Açılışta başlama</strong> (<code>RECEIVE_BOOT_COMPLETED</code>): telefon yeniden başladığında uyarıların ve takibin sürmesi için.</li>
+<li><strong>Uyanık tutma</strong> (<code>WAKE_LOCK</code>, Android’in WorkManager kitaplığından): zamanlanmış arka plan işlerinin (uyarı denetimi, yenileme, otomatik yedek) yarıda kesilmeden bitmesi için.</li>
+<li><strong>Google Play faturalandırma</strong> (<code>com.android.vending.BILLING</code>): Pro’yu satın alabilmen için.</li>
+</ul>
+<p>Uygulama <code>INTERNET</code> iznini istemez ve yüklü uygulamaların tamamını listeleme iznini (<code>QUERY_ALL_PACKAGES</code>) kullanmaz.</p>
+
+<h2>Telefonda saklananlar</h2>
+<p>Aşağıdakilerin hepsi yalnızca uygulamanın kendi verisinde, telefonunda durur:</p>
+<ul>
+<li>uygulama başına günlük mobil ve Wi-Fi kullanım miktarları (kullanım geçmişi);</li>
+<li>Wi-Fi bağlantı kayıtları: ağ adı, erişim noktası kimliği, bağlantının başlangıcı, bitişi ve kullanılan veri miktarı;</li>
+<li>senin girdiğin bilgiler: paketler, ek paketler, uyarı eşikleri ve limitler, ağ türleri ve görünen adlar, operatör okumaları (değer ve isteğe bağlı not);</li>
+<li>Pro durumu: deneme başlangıcı ve satın alma bilgisi.</li>
+</ul>
+<p>Operatör mesajını okuma alanına yapıştırırsan metin yalnızca o an, telefonda incelenir; uygulama mesajlarını kendisi okumaz ve yapıştırılan metni saklamaz. Mesajların, ekran içeriğin ve gezinme geçmişin okunmaz.</p>
+
+<h2>Yedek ve dışa aktarma dosyaları</h2>
+<p>“Yedek al”, otomatik yedek (Pro) ve CSV dışa aktarma, dosyayı yalnızca senin seçtiğin konuma yazar. Yedek dosyası Wi-Fi ağ adlarını da içerir. Bulutla eşitlenen bir klasör seçersen dosya o uygulama aracılığıyla telefondan çıkar; bu senin seçimindir.</p>
+<p><strong>Android yedeklemesi:</strong> bu uygulamanın verisi Android’in bulut yedeğine (Google hesabı, Google Drive) alınmaz; uygulama bunu kapatır. Android 12 ve sonrasında yeni telefona geçerken kabloyla ya da iki telefon arasında doğrudan, senin başlattığın cihazdan cihaza aktarma, uygulamanın verisini (Pro durumu dahil) buluta uğramadan yeni telefona taşıyabilir. Android 10 ve 11’de Android bu uygulamanın verisini ne yedekler ne taşır; verini taşımak için “Yedek al” ile kendi seçtiğin konuma yedek alabilirsin.</p>
+
+<h2>Pro satın alma</h2>
+<p>Pro, Google Play Faturalandırma ile Google Play Store uygulaması üzerinden satın alınır. Ödeme bilgilerini uygulama görmez; ödemeyi Google işler ve <a href="https://policies.google.com/privacy" hreflang="tr">Google Gizlilik Politikası</a> geçerlidir. Uygulama Play Store uygulamasına yalnızca Pro’nun satın alınıp alınmadığını sorar ve sonucu telefonda saklar. Play Faturalandırma kitaplığının tanılama bileşeni uygulamada devre dışıdır; internet izni olmadığı için zaten veri gönderemez.</p>
+
+<h2>Üçüncü taraflar</h2>
+<p>Uygulamada reklam, analiz, hata raporlama ya da sosyal ağ bileşeni yoktur. Veri, uygulama tarafından hiçbir üçüncü tarafla paylaşılmaz ya da satılmaz.</p>
+
+<h2>Kontrol sende</h2>
+<p>İzinleri istediğin zaman uygulamada Ayarlar → İzinler’den ya da telefon ayarlarından geri alabilirsin. Wi-Fi ağ geçmişi isteğe bağlıdır ve varsayılan olarak kapalıdır.</p>
+
+<h2>Verileri silme</h2>
+<p>Uygulamayı kaldırdığında ya da telefon ayarlarında Uygulamalar → Kotam → Depolama → Verileri temizle’ye dokunduğunda uygulamanın bütün verileri silinir. Kendin oluşturduğun yedek ve CSV dosyalarını sen silersin. Geliştiricide senin hakkında silinecek bir veri yoktur, çünkü hiçbir veri ona ulaşmaz.</p>
+
+<h2>Çocuklar</h2>
+<p>Uygulama çocuklara yönelik değildir ve kimseden, çocuklar dahil, kişisel veri toplamaz.</p>
+
+<h2>Değişiklikler</h2>
+<p>Bu politika değişirse güncel hâli bu sayfada yayımlanır ve yukarıdaki yürürlük tarihi değişir. Uygulama içindeki sayfa da uygulama güncellemesiyle güncellenir.</p>
+
+<h2>İletişim</h2>
+<p>Sorular için: Muhammed Yekda Bilgin, destek@kotam.app</p>
+</section>
+
+<section id="en" lang="en">
+<h1>Privacy policy</h1>
+<p class="meta">Kotam (Android) · Developer: Muhammed Yekda Bilgin · Effective date: {{TARIH}}</p>
+
+<h2>In short</h2>
+<p>Kotam shows the mobile and Wi-Fi data used on your phone. The app has <strong>no internet permission</strong>: it can’t connect to the internet and sends your data to no server. Everything is stored only on your phone. There is no component that sends ads, analytics or crash reports; no data reaches the developer.</p>
+
+<h2>Permissions and why</h2>
+<ul>
+<li><strong>Usage access</strong> (<code>PACKAGE_USAGE_STATS</code>, required): to read the per-app mobile and Wi-Fi data amounts Android keeps. With the same permission the app also reads when apps were last opened; this is used only for the “not opened, but used data” list.</li>
+<li><strong>Location</strong> (<code>ACCESS_FINE_LOCATION</code>, <code>ACCESS_COARSE_LOCATION</code>, optional): Android gives the name of the connected Wi-Fi network (SSID) and the access point’s identifier (BSSID) only to apps with the location permission. The app reads them to split usage by network. Your GPS location is not taken or recorded. Without the permission, Wi-Fi is still counted in total; only the network names are missing.</li>
+<li><strong>Background location</strong> (<code>ACCESS_BACKGROUND_LOCATION</code>, optional): asked for, with its own explanation, only if you turn on “Wi-Fi network history” in the app, to record the names of networks you connect to while the app is closed. Off by default and can be taken back any time.</li>
+<li><strong>Notifications</strong> (<code>POST_NOTIFICATIONS</code>): for plan alerts, the period summary and the optional persistent notification.</li>
+<li><strong>Foreground service</strong> (<code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_SPECIAL_USE</code>): to record the start and end of Wi-Fi connections the moment they happen while “Instant Wi-Fi tracking” is on (together with the persistent notification and Wi-Fi network history).</li>
+<li><strong>Network state</strong> (<code>ACCESS_NETWORK_STATE</code>, <code>ACCESS_WIFI_STATE</code>): to see whether the connection is mobile or Wi-Fi.</li>
+<li><strong>Start at boot</strong> (<code>RECEIVE_BOOT_COMPLETED</code>): so alerts and tracking continue after the phone restarts.</li>
+<li><strong>Keep awake</strong> (<code>WAKE_LOCK</code>, from Android’s WorkManager library): so scheduled background work (alert checks, refreshes, automatic backup) finishes without being cut off.</li>
+<li><strong>Google Play billing</strong> (<code>com.android.vending.BILLING</code>): so you can buy Pro.</li>
+</ul>
+<p>The app does not ask for the <code>INTERNET</code> permission and does not use the permission to list all installed apps (<code>QUERY_ALL_PACKAGES</code>).</p>
+
+<h2>What is stored on the phone</h2>
+<p>All of the following stays only in the app’s own data on your phone:</p>
+<ul>
+<li>daily mobile and Wi-Fi usage per app (usage history);</li>
+<li>Wi-Fi connection records: network name, access point identifier, start and end of the connection and the data used;</li>
+<li>what you enter: plans, add-ons, alert thresholds and limits, network types and display names, carrier readings (value and an optional note);</li>
+<li>Pro state: when the trial started and whether Pro was bought.</li>
+</ul>
+<p>If you paste a carrier message into the reading field, the text is examined only at that moment, on the phone; the app never reads your messages itself and does not store the pasted text. Your messages, screen content and browsing history are not read.</p>
+
+<h2>Backup and export files</h2>
+<p>“Back up”, automatic backup (Pro) and CSV export write the file only to the place you choose. The backup file also contains Wi-Fi network names. If you pick a folder that syncs to the cloud, the file leaves the phone through that app; that is your choice.</p>
+<p><strong>Android backup:</strong> this app’s data is not included in Android’s cloud backup (Google account, Google Drive); the app turns it off. On Android 12 and later, a device-to-device transfer you start when moving to a new phone, by cable or directly between the two phones, can move the app’s data (Pro state included) to the new phone without going through the cloud. On Android 10 and 11, Android neither backs up nor transfers this app’s data; to move it, make a backup with “Back up” to a place you choose.</p>
+
+<h2>Buying Pro</h2>
+<p>Pro is bought with Google Play Billing through the Google Play Store app. The app never sees your payment details; Google processes the payment and the <a href="https://policies.google.com/privacy" hreflang="en">Google Privacy Policy</a> applies. The app only asks the Play Store app whether Pro was bought and keeps the answer on the phone. The Play Billing library’s diagnostics component is turned off in the app; without the internet permission it could not send data anyway.</p>
+
+<h2>Third parties</h2>
+<p>The app has no advertising, analytics, crash reporting or social network components. The app shares or sells no data to any third party.</p>
+
+<h2>You are in control</h2>
+<p>You can take permissions back any time in the app under Settings → Permissions or in the phone’s settings. Wi-Fi network history is optional and off by default.</p>
+
+<h2>Deleting your data</h2>
+<p>All of the app’s data is deleted when you uninstall the app or tap Apps → Kotam → Storage → Clear data in the phone’s settings. Backup and CSV files you created yourself are yours to delete. The developer holds no data about you to delete, since no data reaches the developer.</p>
+
+<h2>Children</h2>
+<p>The app is not directed at children and collects no personal data from anyone, children included.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the current version is published on this page and the effective date above changes. The page inside the app is updated with an app update.</p>
+
+<h2>Contact</h2>
+<p>For questions: Muhammed Yekda Bilgin, destek@kotam.app</p>
+</section>
+
+</div>
+</main>
+<footer class="foot">
+  <div class="wrap fine"><span>© 2026 Kotam</span><a href="mailto:destek@kotam.app">destek@kotam.app</a></div>
+</footer>
+</body>
+</html>

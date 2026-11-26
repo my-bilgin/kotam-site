@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="{{_.lang}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{meta.title}}</title>
+<meta name="description" content="{{meta.description}}">
+{{_.head}}
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kotam">
+<meta property="og:title" content="{{meta.title}}">
+<meta property="og:description" content="{{meta.description}}">
+<meta property="og:url" content="{{_.url}}">
+<meta property="og:image" content="{{_.site}}/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{{meta.og_alt}}">
+<meta property="og:locale" content="{{_.og_locale}}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{meta.title}}">
+<meta name="twitter:description" content="{{meta.description}}">
+<meta name="twitter:image" content="{{_.site}}/assets/og.png">
+<meta name="theme-color" content="#fbfbff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1116" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="stylesheet" href="/assets/site.css?v={{_.v}}">
+</head>
+<body>
+<a class="skip" href="#main">{{nav.skip}}</a>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="{{_.home}}" aria-label="{{nav.home}}"><img src="/assets/logo.svg" alt="" width="34" height="34"><span>Kotam</span></a>
+    <nav class="links" aria-label="{{nav.features}}">
+      <a href="#features">{{nav.features}}</a>
+      <a href="#privacy">{{nav.privacy}}</a>
+      <a href="#pro">{{nav.pro}}</a>
+      <a href="#faq">{{nav.faq}}</a>
+    </nav>
+    {{_.switcher}}
+  </div>
+</header>
+
+<main id="main">
+<section class="hero">
+  <div class="wrap hero-in">
+    <div class="hero-copy">
+      <p class="eyebrow">{{hero.eyebrow}}</p>
+      <h1>{{hero.title}}</h1>
+      <p class="lead">{{hero.lead}}</p>
+      <div class="cta-row">{{_.cta}}<a class="btn ghost" href="#features">{{cta.secondary}}</a></div>
+      <ul class="chips">{{#each hero.chips}}<li>{{.}}</li>{{/each}}</ul>
+    </div>
+    <div class="hero-art">
+      <div class="phone" role="img" aria-label="{{mock.alt}}">
+        <div class="screen" aria-hidden="true">
+          <div class="sbar"><span>9:41</span><span class="sb-r"><i class="sb-num">{{mock.status_num}}</i><i class="sb-sig"></i><i class="sb-bat"></i></span></div>
+          <div class="appbar"><img src="/assets/logo.svg" alt="" width="30" height="30"><div><b>Kotam</b><small>{{mock.summary}}</small></div></div>
+          <div class="pill">{{mock.period}}</div>
+          <div class="card main">
+            <div class="c-t">{{mock.left}}</div><div class="c-s">{{mock.renews_on}}</div>
+            <div class="big"><b>{{mock.amount}}</b> {{mock.total}}</div>
+            <div class="bar"><i class="seg roll" style="width:6%"></i><i class="seg use" style="width:32.5%"></i></div>
+            <dl class="trio"><div><dt>{{mock.renews_in}}</dt><dd>{{mock.days}}</dd></div><div><dt>{{mock.budget}}</dt><dd>{{mock.budget_v}}</dd></div><div><dt>{{mock.in_use}}</dt><dd>{{mock.main_plan}}</dd></div></dl>
+          </div>
+          <div class="duo">
+            <div class="card"><div class="c-t">{{mock.mobile}}</div><div class="mid">{{mock.mobile_v}}</div><div class="c-s">{{mock.this_period}}</div></div>
+            <div class="card"><div class="c-t">{{mock.wifi}}</div><div class="mid">{{mock.wifi_v}}</div><div class="c-s">{{mock.connected}}</div></div>
+          </div>
+          <div class="card plain">
+            <div class="c-h">{{mock.daily}}</div>
+            <div class="chart"><i style="--h:28%"></i><i style="--h:44%"></i><i style="--h:20%"></i><i style="--h:62%"></i><i style="--h:35%"></i><i style="--h:80%" class="hi"></i><i style="--h:48%"></i><i style="--h:26%"></i><i style="--h:55%"></i><i style="--h:38%"></i><i style="--h:70%"></i><i style="--h:30%"></i></div>
+          </div>
+          <div class="tabs">{{#each mock.tabs}}<span>{{.}}</span>{{/each}}</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="where">
+  <div class="wrap where-in">
+    <div>
+      <p class="kicker">{{where.kicker}}</p>
+      <h2>{{where.title}}</h2>
+      <p class="body">{{where.body}}</p>
+    </div>
+    <figure class="split" aria-label="{{mock.apps_alt}}">
+      <figcaption>{{where.used}}</figcaption>
+      <div class="split-bar" aria-hidden="true"><i class="k1" style="flex:31"></i><i class="k2" style="flex:19"></i><i class="k3" style="flex:12"></i><i class="k4" style="flex:8.4"></i><i class="k5" style="flex:6.6"></i><i class="k0" style="flex:123"></i></div>
+      <ul class="legend">
+        <li><i class="k1"></i>{{mock.apps.0.n}}<b>{{mock.apps.0.v}}</b></li>
+        <li><i class="k2"></i>{{mock.apps.1.n}}<b>{{mock.apps.1.v}}</b></li>
+        <li><i class="k3"></i>{{mock.apps.2.n}}<b>{{mock.apps.2.v}}</b></li>
+        <li><i class="k4"></i>{{mock.apps.3.n}}<b>{{mock.apps.3.v}}</b></li>
+        <li><i class="k5"></i>{{mock.apps.4.n}}<b>{{mock.apps.4.v}}</b></li>
+        <li><i class="k0"></i>{{where.remaining}}<b>{{where.remaining_v}}</b></li>
+      </ul>
+    </figure>
+  </div>
+</section>
+
+<section id="features" class="features">
+  <div class="wrap">
+    <p class="kicker">{{features.kicker}}</p>
+    <h2 class="sec-title">{{features.title}}</h2>
+
+    <article class="row">
+      <div class="row-copy">
+        <h3>{{features.plans.title}}</h3>
+        <p>{{features.plans.body}}</p>
+        <ul class="ticks">{{#each features.plans.points}}<li>{{.}}</li>{{/each}}</ul>
+      </div>
+      <div class="row-art"><div class="panel" role="img" aria-label="{{mock.plans_alt}}"><div aria-hidden="true">
+        <div class="card plain"><div class="c-l">{{mock.main_plan}}</div><div class="bar thin"><i class="seg use" style="width:43%"></i></div><div class="fig"><span>{{mock.main_fig}}</span><b>{{mock.main_left}}</b></div></div>
+        <div class="c-h sm">{{mock.addons}}</div>
+        <div class="card plain glow"><div class="c-row"><b>{{mock.rollover}}</b><span class="badge">{{mock.in_use_badge}}</span></div><div class="c-s">{{mock.rollover_note}}</div><div class="bar thin"><i class="seg roll" style="width:40%"></i></div><div class="fig"><span>{{mock.rollover_fig}}</span><b>{{mock.rollover_left}}</b></div></div>
+        <div class="card plain"><div class="c-row"><b>{{mock.addon_name}}</b></div><div class="c-s">{{mock.addon_note}}</div><div class="bar thin"><i class="seg teal" style="width:0%"></i></div><div class="fig"><span>{{mock.addon_fig}}</span><b>{{mock.addon_left}}</b></div></div>
+      </div></div></div>
+    </article>
+
+    <article class="row flip">
+      <div class="row-copy">
+        <h3>{{features.apps.title}}</h3>
+        <p>{{features.apps.body}}</p>
+        <ul class="ticks">{{#each features.apps.points}}<li>{{.}}</li>{{/each}}</ul>
+      </div>
+      <div class="row-art"><div class="panel" role="img" aria-label="{{mock.apps_alt}}"><div aria-hidden="true">
+        <div class="fchips">{{#each mock.filters}}<span>{{.}}</span>{{/each}}</div>
+        <div class="card plain list">
+          <div class="app"><i class="ico k1"></i><div><div class="c-row"><b>{{mock.apps.0.n}}</b><b>{{mock.apps.0.v}}</b></div><small>{{mock.apps.0.s}}</small><div class="bar hair"><i class="seg use" style="width:100%"></i></div></div></div>
+          <div class="app"><i class="ico k2"></i><div><div class="c-row"><b>{{mock.apps.1.n}}</b><b>{{mock.apps.1.v}}</b></div><small>{{mock.apps.1.s}}</small><div class="bar hair"><i class="seg use" style="width:61%"></i></div></div></div>
+          <div class="app"><i class="ico k3"></i><div><div class="c-row"><b>{{mock.apps.2.n}}</b><b>{{mock.apps.2.v}}</b></div><small>{{mock.apps.2.s}}</small><div class="bar hair"><i class="seg use" style="width:39%"></i></div></div></div>
+          <div class="app"><i class="ico k4"></i><div><div class="c-row"><b>{{mock.apps.3.n}}</b><b>{{mock.apps.3.v}}</b></div><small>{{mock.apps.3.s}}</small><div class="bar hair"><i class="seg use" style="width:27%"></i></div></div></div>
+          <div class="app"><i class="ico k5"></i><div><div class="c-row"><b>{{mock.apps.4.n}}</b><b>{{mock.apps.4.v}}</b></div><small>{{mock.apps.4.s}}</small><div class="bar hair"><i class="seg use" style="width:21%"></i></div></div></div>
+        </div>
+      </div></div></div>
+    </article>
+
+    <article class="row">
+      <div class="row-copy">
+        <h3>{{features.wifi.title}}</h3>
+        <p>{{features.wifi.body}}</p>
+        <ul class="ticks">{{#each features.wifi.points}}<li>{{.}}</li>{{/each}}</ul>
+      </div>
+      <div class="row-art"><div class="panel" role="img" aria-label="{{mock.wifi_alt}}"><div aria-hidden="true">
+        <div class="card main"><div class="c-t">{{mock.wifi}}</div><div class="c-s">{{mock.this_period}}</div><div class="big"><b>{{mock.wifi_v}}</b></div></div>
+        <div class="card plain list">
+          <div class="net"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M2 9a15 15 0 0 1 20 0M5.5 12.5a10 10 0 0 1 13 0M9 16a5 5 0 0 1 6 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="19.5" r="1.4" fill="currentColor"/></svg><div><div class="c-row"><b>{{mock.nets.0.n}}</b><b>{{mock.nets.0.v}}</b></div><div class="bar hair"><i class="seg roll" style="width:100%"></i></div></div></div>
+          <div class="net"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M2 9a15 15 0 0 1 20 0M5.5 12.5a10 10 0 0 1 13 0M9 16a5 5 0 0 1 6 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="19.5" r="1.4" fill="currentColor"/></svg><div><div class="c-row"><b>{{mock.nets.1.n}}</b><b>{{mock.nets.1.v}}</b></div><div class="bar hair"><i class="seg roll" style="width:22%"></i></div></div></div>
+          <div class="net"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M2 9a15 15 0 0 1 20 0M5.5 12.5a10 10 0 0 1 13 0M9 16a5 5 0 0 1 6 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="19.5" r="1.4" fill="currentColor"/></svg><div><div class="c-row"><b>{{mock.nets.2.n}}</b><b>{{mock.nets.2.v}}</b></div><div class="bar hair"><i class="seg roll" style="width:4%"></i></div></div></div>
+        </div>
+      </div></div></div>
+    </article>
+
+    <article class="row flip">
+      <div class="row-copy">
+        <h3>{{features.surfaces.title}}</h3>
+        <p>{{features.surfaces.body}}</p>
+        <ul class="ticks">{{#each features.surfaces.points}}<li>{{.}}</li>{{/each}}</ul>
+      </div>
+      <div class="row-art"><div class="panel home" role="img" aria-label="{{mock.surf_alt}}"><div aria-hidden="true">
+        <div class="sbar on-dark"><span>9:41</span><span class="sb-r"><i class="sb-num">{{mock.status_num}}</i><i class="sb-sig"></i><i class="sb-bat"></i></span></div>
+        <div class="surf">
+          <div class="widget"><div class="c-row"><span><b>{{mock.amount}}</b> <small>{{mock.w_left}}</small></span><small>{{mock.w_pct}}</small></div><div class="bar thin"><i class="seg roll" style="width:6%"></i><i class="seg use" style="width:32.5%"></i></div><small>{{mock.w_detail}}</small></div>
+          <div class="tile"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M6 20v-4M12 20V10M18 20V4" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg><div><b>{{mock.tile}}</b><small>{{mock.tile_v}}</small></div></div>
+        </div>
+        <div class="notif"><img src="/assets/logo.svg" alt="" width="22" height="22"><div><div class="c-row"><small>Kotam · {{mock.now}}</small></div><b>{{mock.notif_title}}</b><small>{{mock.notif_body}}</small></div></div>
+      </div></div></div>
+    </article>
+
+    <h3 class="grid-title">{{features.grid_title}}</h3>
+    <ul class="grid">
+      <li><h4>{{features.grid.0.t}}</h4><p>{{features.grid.0.d}}</p></li>
+      <li><h4>{{features.grid.1.t}} <span class="pro-b">Pro</span></h4><p>{{features.grid.1.d}}</p></li>
+      <li><h4>{{features.grid.2.t}} <span class="pro-b">Pro</span></h4><p>{{features.grid.2.d}}</p></li>
+      <li><h4>{{features.grid.3.t}} <span class="pro-b">Pro</span></h4><p>{{features.grid.3.d}}</p></li>
+      <li><h4>{{features.grid.4.t}} <span class="pro-b">Pro</span></h4><p>{{features.grid.4.d}}</p></li>
+      <li><h4>{{features.grid.5.t}}</h4><p>{{features.grid.5.d}}</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="shots" aria-labelledby="shots-h">
+  <div class="wrap">
+    <p class="kicker">{{shots.kicker}}</p>
+    <h2 id="shots-h" class="sec-title">{{shots.title}}</h2>
+    <p class="body">{{shots.body}}</p>
+    <div class="shot-row">
+      <figure class="shot"><div class="frame"><img src="{{_.screens}}/summary.webp" alt="{{shots.summary_alt}}" width="540" height="1212" loading="lazy" decoding="async"></div><figcaption>{{shots.summary}}</figcaption></figure>
+      <figure class="shot"><div class="frame"><img src="{{_.screens}}/plans.webp" alt="{{shots.plans_alt}}" width="540" height="1212" loading="lazy" decoding="async"></div><figcaption>{{shots.plans}}</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="privacy" class="privacy">
+  <div class="wrap">
+    <p class="kicker">{{privacy.kicker}}</p>
+    <h2>{{privacy.title}}</h2>
+    <p class="body">{{privacy.body}}</p>
+    <div class="perm-line" aria-hidden="true"><code>android.permission.INTERNET</code></div>
+    <ul class="facts">{{#each privacy.facts}}<li><h3>{{.t}}</h3><p>{{.d}}</p></li>{{/each}}</ul>
+    <div class="perms">
+      <h3>{{privacy.perm_title}}</h3>
+      <dl>{{#each privacy.perms}}<div><dt>{{.t}}</dt><dd>{{.d}}</dd></div>{{/each}}</dl>
+      <a class="arrow" href="{{_.policy}}">{{privacy.link}}</a>
+    </div>
+  </div>
+</section>
+
+<section id="pro" class="plans">
+  <div class="wrap">
+    <p class="kicker">{{pro.kicker}}</p>
+    <h2 class="sec-title">{{pro.title}}</h2>
+    <p class="body">{{pro.body}}</p>
+    <div class="cols">
+      <div class="col"><h3>{{pro.free_title}}</h3><p class="sub">{{pro.free_sub}}</p><ul class="ticks">{{#each pro.free}}<li>{{.}}</li>{{/each}}</ul></div>
+      <div class="col is-pro"><h3>{{pro.pro_title}}</h3><p class="sub">{{pro.pro_sub}}</p><ul class="ticks">{{#each pro.pro}}<li>{{.}}</li>{{/each}}</ul><p class="note">{{pro.note}}</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="faq">
+  <div class="wrap narrow">
+    <p class="kicker">{{faq.kicker}}</p>
+    <h2 class="sec-title">{{faq.title}}</h2>
+    {{#each faq.items}}<details><summary>{{.q}}</summary><p>{{.a}}</p></details>{{/each}}
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap narrow">
+    <img src="/assets/logo.svg" alt="" width="56" height="56">
+    <h2>{{contact.title}}</h2>
+    <p class="body">{{contact.body}}</p>
+    <p><a class="mail" href="mailto:{{_.email}}">{{_.email}}</a></p>
+    <div class="cta-row center">{{_.cta}}</div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div><a class="brand" href="{{_.home}}" aria-label="{{nav.home}}"><img src="/assets/logo.svg" alt="" width="28" height="28"><span>Kotam</span></a><p>{{footer.tagline}}</p></div>
+    <nav aria-label="{{footer.privacy}}"><a href="{{_.policy}}">{{footer.privacy}}</a><a href="mailto:{{_.email}}">{{footer.contact}}</a></nav>
+    <nav class="langs" aria-label="{{nav.language}}">{{_.lang_links}}</nav>
+  </div>
+  <div class="wrap fine"><span>© {{_.year}} Kotam</span><span>{{footer.rights}}</span></div>
+</footer>
+</body>
+</html>

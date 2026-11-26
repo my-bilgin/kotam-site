@@ -1,0 +1,340 @@
+{
+  "meta": {
+    "title": "Kotam — Mobil internetin nereye gidiyor, gör",
+    "description": "Kotam, Android’de mobil veri kullanımını takip eder: paketler, ek paketler, devreden internet ve uygulama başına kullanım. İnternet izni yok, reklam yok, hesap yok. Verilerin telefonundan çıkmaz.",
+    "og_alt": "Kotam logosu ve “Mobil internetin nereye gidiyor, gör” yazısı"
+  },
+  "nav": {
+    "features": "Özellikler",
+    "privacy": "Gizlilik",
+    "pro": "Ücretsiz ve Pro",
+    "faq": "Sorular",
+    "language": "Dil",
+    "skip": "İçeriğe geç",
+    "home": "Kotam ana sayfa"
+  },
+  "cta": {
+    "soon": "Yakında Google Play’de",
+    "live": "Google Play’den indir",
+    "secondary": "Neler yapıyor?"
+  },
+  "hero": {
+    "eyebrow": "Android için mobil veri takibi",
+    "title": "İnternetin <em>nereye</em> gidiyor, gör.",
+    "lead": "Operatörün sana kalanı söyler. Kotam hangi uygulamanın, hangi gün, hangi paketten harcadığını gösterir. Üstelik hiçbiri telefonundan çıkmaz.",
+    "chips": [
+      "İnternet izni yok",
+      "Reklam yok",
+      "Hesap yok",
+      "Android 10+"
+    ]
+  },
+  "mock": {
+    "alt": "Kotam’ın Özet ekranının çizimi: 20 GB’ın 12,3 GB’ı kaldı, yenilenmeye 9 gün var, günlük bütçe 1,37 GB.",
+    "summary": "Özet",
+    "period": "Bu dönem · 1 Kas – 21 Kas",
+    "left": "Kalan veri",
+    "renews_on": "1 Ara tarihinde yenilenir",
+    "amount": "12,3 GB",
+    "total": "/ 20,00 GB",
+    "renews_in": "Yenilenmeye",
+    "days": "9 gün",
+    "budget": "Günlük bütçe",
+    "budget_v": "1,37 GB",
+    "in_use": "Şu an düşülen",
+    "main_plan": "Ana paket",
+    "mobile": "Mobil",
+    "mobile_v": "7,7 GB",
+    "wifi": "Wi-Fi",
+    "wifi_v": "48,2 GB",
+    "this_period": "Bu dönem",
+    "connected": "Bağlı: Ev",
+    "daily": "Günlük kullanım",
+    "tabs": [
+      "Özet",
+      "Uygulamalar",
+      "Wi-Fi",
+      "Paketler"
+    ],
+    "plans_alt": "Paketler ekranının çizimi: ana paket, devreden veri ve hafta sonu ek paketi.",
+    "addons": "Ek paketler",
+    "rollover": "Devreden veri",
+    "rollover_note": "Geçen dönemden devreden · yenilemede silinir",
+    "in_use_badge": "Kullanılıyor",
+    "rollover_fig": "1,2 GB / 3,00 GB",
+    "rollover_left": "Kalan 1,80 GB",
+    "main_fig": "6,5 GB / 15,00 GB",
+    "main_left": "Kalan 8,50 GB",
+    "addon_name": "Hafta sonu paketi",
+    "addon_note": "Ek paket · cumartesi başlar",
+    "addon_fig": "0 B / 2,00 GB",
+    "addon_left": "Kalan 2,00 GB",
+    "apps_alt": "Uygulamalar ekranının çizimi: bu dönem her uygulamanın harcadığı mobil veri.",
+    "apps_title": "Uygulamalar",
+    "filters": [
+      "Mobil",
+      "Wi-Fi",
+      "Arka plan",
+      "Tümü"
+    ],
+    "apps": [
+      {
+        "n": "Video",
+        "v": "3,1 GB",
+        "s": "Mobil 3,1 GB · Wi-Fi 21 GB"
+      },
+      {
+        "n": "Sosyal",
+        "v": "1,9 GB",
+        "s": "Mobil 1,9 GB · arka plan %34"
+      },
+      {
+        "n": "Müzik",
+        "v": "1,2 GB",
+        "s": "Mobil 1,2 GB · Wi-Fi 4,0 GB"
+      },
+      {
+        "n": "Harita",
+        "v": "840 MB",
+        "s": "Mobil 840 MB · Wi-Fi 12 MB"
+      },
+      {
+        "n": "Tarayıcı",
+        "v": "660 MB",
+        "s": "Mobil 660 MB · Wi-Fi 6,3 GB"
+      }
+    ],
+    "wifi_alt": "Ağlara göre ayrılmış Wi-Fi kullanımının çizimi: Ev, Ofis ve Kafe.",
+    "nets": [
+      {
+        "n": "Ev",
+        "v": "38,6 GB"
+      },
+      {
+        "n": "Ofis",
+        "v": "8,4 GB"
+      },
+      {
+        "n": "Kafe",
+        "v": "1,2 GB"
+      }
+    ],
+    "surf_alt": "Ana ekran widget’ı, hızlı ayar kutucuğu ve bildirimin çizimi; hepsi kalan veriyi gösteriyor.",
+    "w_left": "kaldı",
+    "w_pct": "%39",
+    "w_detail": "9 gün · Ana paket",
+    "tile": "Kalan veri",
+    "tile_v": "12,3 GB kaldı",
+    "notif_title": "Ana paket: %80 kullanıldı",
+    "notif_body": "4,0 GB kaldı · yenilenmeye 9 gün",
+    "now": "şimdi",
+    "status_num": "12"
+  },
+  "where": {
+    "kicker": "Kotam nereye gitti",
+    "title": "“12,3 GB kaldı” hikâyenin yalnızca yarısı.",
+    "body": "Kotam, Android’in her uygulama için zaten tuttuğu kullanım rakamlarını okur ve paketinle yan yana koyar. Kalanı görürsün; gerisini neyin yediğini de.",
+    "used": "Bu dönem harcanan",
+    "remaining": "Kalan",
+    "remaining_v": "12,3 GB"
+  },
+  "features": {
+    "kicker": "Özellikler",
+    "title": "Kotanla ilgili her şey tek ekranda.",
+    "plans": {
+      "title": "Ana paketin, ek paketlerin, devreden internetin",
+      "body": "Ana paketini bir kez gir. Günlük, haftalık, hediye ya da uygulamaya özel ek paketleri aldıkça ekle. Kotam o an hangisinden düşüldüğünü ve her birinde ne kaldığını bilir.",
+      "points": [
+        "<strong>Devreden internet:</strong> geçen dönem kullanmadığın veri bu döneme eklenir; önce mi sonra mı harcanacağını sen seçersin.",
+        "<strong>Kalan gün ve günlük bütçe:</strong> yenilenmeye kadar idare etmek için günde ne kadar harcayabileceğini görürsün.",
+        "<strong>Bitiş tahmini:</strong> bu hızla paketin dönem bitmeden tükenecekse önceden bilirsin."
+      ]
+    },
+    "apps": {
+      "title": "Her uygulama, her gün",
+      "body": "Her uygulamanın mobilde ve Wi-Fi’da ne kadar harcadığını, bunun ne kadarının arka planda gittiğini gör. Grafikte bir güne dokun, o gün ne olduğuna bak.",
+      "points": [
+        "<strong>İlk günden geçmiş:</strong> Android yaklaşık son 90 günü verir; grafikler boş başlamaz.",
+        "<strong>Sessiz harcayanlar:</strong> hiç açmadığın hâlde veri harcayan uygulamaların listesi."
+      ]
+    },
+    "wifi": {
+      "title": "Wi-Fi da var, ağ ağ",
+      "body": "Kotası olan tek şey mobil internet değil. Kotam Wi-Fi kullanımını da sayar ve ağlara göre ayırır: ev, ofis, paylaştığın bir hotspot.",
+      "points": [
+        "<strong>Ağ başına toplam</strong>, her ağa kendi verdiğin adla.",
+        "<strong>İsteğe bağlı ağ geçmişi:</strong> uygulama kapalıyken de kaydeder. Varsayılan olarak kapalıdır."
+      ]
+    },
+    "surfaces": {
+      "title": "Lazım olan rakam, baktığın yerde",
+      "body": "Ne kadar internetin kaldığını öğrenmek için uygulama açmak zorunda kalmamalısın.",
+      "points": [
+        "<strong>Ana ekran widget’ı:</strong> küçüğü ücretsiz; bugünkü kullanımı ve günlük bütçeyi gösteren büyüğü Pro’da.",
+        "<strong>Hızlı ayar kutucuğu:</strong> kalan veri, tek kaydırma uzağında.",
+        "<strong>Kalıcı bildirim:</strong> kalan veri bildirim panelinde; Pro’da paket satırları ve tahmin de gelir.",
+        "<strong>Durum çubuğunda rakam (Pro):</strong> kalan GB, ekranın tepesinde hep gözünün önünde."
+      ]
+    },
+    "grid_title": "Bir de işi kolaylaştıran ayrıntılar",
+    "grid": [
+      {
+        "t": "Bitmeden haber verir",
+        "d": "Paketin %80 ve %100’üne geldiğinde ve bu hızla yenilenmeden tükenecekse bildirim gelir."
+      },
+      {
+        "t": "Uygulama ve ağ başına limit",
+        "d": "Tek bir uygulamaya mobil limit, tek bir Wi-Fi ağına sınır koy; dolunca haberin olsun."
+      },
+      {
+        "t": "Ani artış uyarısı",
+        "d": "Bir uygulama birdenbire her zamankinden çok daha fazla veri harcamaya başlarsa öğrenirsin."
+      },
+      {
+        "t": "Dönem geçmişi ve paket önerisi",
+        "d": "Geçmiş dönemlere bak; paketin sana büyük mü, küçük mü, tam mı geliyor gör."
+      },
+      {
+        "t": "Saatlere göre kullanım",
+        "d": "İnternetinin günün hangi saatlerinde harcandığını gösteren ısı haritası."
+      },
+      {
+        "t": "Yedek ve CSV",
+        "d": "Elle yedek alma ve geri yükleme ücretsiz. Pro’da seçtiğin klasöre düzenli otomatik yedek ve CSV dışa aktarma var."
+      }
+    ]
+  },
+  "shots": {
+    "kicker": "Uygulamada",
+    "title": "Gerçek ekranlar, doğrudan telefondan.",
+    "body": "Taslak değil: Android’de çalışan Kotam, açık temada. Koyu tema ve Material You renkleri telefonuna uyar.",
+    "summary": "Özet — kalan veri, yenilenmeye kalan gün ve günlük bütçe",
+    "summary_alt": "Kotam’ın Özet ekranının görüntüsü: 40 GB’ın 39,99 GB’ı kaldı, 6 gün sonra yenilenir, günlük bütçe 3,33 GB, şu an devreden veri kullanılıyor.",
+    "plans": "Paketler — ana paket, ek paketler ve devreden internet",
+    "plans_alt": "Kotam’ın Paketler ekranının görüntüsü: ana paket ve “Kullanılıyor” olarak işaretli devreden veri paketi."
+  },
+  "privacy": {
+    "kicker": "Gizlilik",
+    "title": "Verini hiçbir yere gönderemez. İstese de.",
+    "body": "Kotam, Android’den internet iznini istemez. Bu izin olmadan bir uygulama ağ bağlantısı açamaz. Yani kullanım geçmişin, ağ adların ve paketlerin telefonunda kalır; başka kimsede kopyası olmaz. Bizde bile.",
+    "facts": [
+      {
+        "t": "İnternet izni yok",
+        "d": "Uygulama internete çıkamaz. Bunu biz vaat etmiyoruz; Android engelliyor."
+      },
+      {
+        "t": "Reklam yok, analiz yok",
+        "d": "Reklam, analiz, hata raporlama ya da sosyal ağ bileşeni yok."
+      },
+      {
+        "t": "Hesap yok",
+        "d": "Üye olmak yok, e-posta vermek yok, silinecek bir profil yok."
+      },
+      {
+        "t": "Dosyaların, senin seçimin",
+        "d": "Yedek ve CSV dosyaları yalnızca senin seçtiğin konuma yazılır."
+      }
+    ],
+    "perm_title": "Hangi izinleri ister, neden?",
+    "perms": [
+      {
+        "t": "Kullanım erişimi — zorunlu",
+        "d": "Android’in tuttuğu uygulama başına veri miktarlarını okumak için. Mesajlar, ekran içeriği ve gezinme geçmişi okunmaz."
+      },
+      {
+        "t": "Konum — isteğe bağlı",
+        "d": "Android, bağlı olduğun Wi-Fi ağının adını yalnızca bu izne sahip uygulamalara verir. Kullanımı ağ ağ ayırmak için kullanılır; GPS konumun alınmaz, kaydedilmez."
+      },
+      {
+        "t": "Bildirimler — isteğe bağlı",
+        "d": "Paket uyarıları ve kalıcı bildirim için."
+      }
+    ],
+    "link": "Gizlilik politikasının tamamını oku"
+  },
+  "pro": {
+    "kicker": "Ücretsiz ve Pro",
+    "title": "Takip ücretsiz. Kolaylık ve analiz Pro.",
+    "body": "Pro tek seferlik bir satın almadır; abonelik yok. Hepsini 7 gün ücretsiz dene. Deneme bitince hiçbir verin silinmez, ücretsiz sürüm çalışmaya devam eder.",
+    "free_title": "Ücretsiz",
+    "free_sub": "Takip için gereken her şey",
+    "free": [
+      "Ana paket, ek paketler ve devreden internet",
+      "Kalan veri, kalan gün, günlük bütçe ve bitiş tahmini",
+      "Uygulama başına mobil ve Wi-Fi kullanımı, günlük geçmişle",
+      "Ağlara göre Wi-Fi kullanımı",
+      "Küçük ana ekran widget’ı",
+      "Hızlı ayar kutucuğu",
+      "Kalan veriyi gösteren kalıcı bildirim",
+      "%80 ve %100 paket uyarıları",
+      "Elle yedek alma ve geri yükleme"
+    ],
+    "pro_title": "Pro",
+    "pro_sub": "Tek seferlik · 7 gün ücretsiz deneme",
+    "pro": [
+      "Bugünkü kullanım ve günlük bütçeyle orta boy widget",
+      "Ayrıntılı bildirim: paket satırları, istatistikler, tahmin",
+      "Durum çubuğunda canlı kalan GB rakamı",
+      "Dönem geçmişi ve paket önerisi",
+      "Saatlere göre kullanım (ısı haritası)",
+      "“Kotam nereye gitti” dökümü",
+      "Uygulama başına mobil limit",
+      "Wi-Fi ağı başına limit",
+      "Ani artış uyarısı",
+      "Operatörün söylediği rakamla karşılaştırma",
+      "Geçmiş dönemi düzeltme",
+      "Düzenli otomatik yedek",
+      "CSV dışa aktarma"
+    ],
+    "note": "Fiyat Google Play’de gösterilecek."
+  },
+  "faq": {
+    "kicker": "Sorular",
+    "title": "Sık sorulanlar",
+    "items": [
+      {
+        "q": "Rakamlar operatörümün söylediğiyle aynı olur mu?",
+        "a": "Çok yakın olur ama her zaman birebir tutmaz. Kotam’ın rakamları, Android’in telefonunda tuttuğu kullanım istatistiklerinden hesaplanan tahminlerdir; operatörün ise kendi şebekesinde ölçüm yapar, farklı yuvarlayabilir ya da farklı anda sayabilir. Faturada geçerli olan operatörünün rakamıdır. Pro’da operatörün söylediği rakamı girip ikisini karşılaştırabilirsin."
+      },
+      {
+        "q": "Neden Kullanım erişimi istiyor?",
+        "a": "Android, uygulamaların ne kadar veri harcadığını yalnızca Kullanım erişimi verdiğin uygulamalara gösterir. Zorunlu tek izin budur. Veri miktarlarını ve uygulamaların son açılış zamanını okumak için kullanılır; mesajların, ekran içeriğin ve gezinme geçmişin okunmaz."
+      },
+      {
+        "q": "Neden konum izni istiyor?",
+        "a": "Yalnızca bağlı olduğun Wi-Fi ağının adını okumak için; Android ağ adını konum bilgisi sayar. GPS konumun alınmaz, kaydedilmez. İzin isteğe bağlıdır: vermezsen Wi-Fi toplamı yine sayılır, yalnızca ağlara göre ayrılmaz."
+      },
+      {
+        "q": "Pili tüketir mi?",
+        "a": "Tüketmesin diye tasarlandı. Kotam trafiğini izlemez; Android’in zaten topladığı istatistikleri okur ve denetimlerini kısa, zamanlanmış arka plan işleriyle yapar. Sürekli çalışan bir servis gerektiren Anlık Wi-Fi takibi isteğe bağlıdır."
+      },
+      {
+        "q": "Verilerimi nasıl silerim?",
+        "a": "Uygulamayı kaldır ya da telefon ayarlarında Uygulamalar → Kotam → Depolama → Verileri temizle’ye dokun; her şey silinir. Kendi oluşturduğun yedek ve CSV dosyalarını sen silersin. Bizde silinecek bir şey yok, çünkü bize hiçbir veri ulaşmıyor."
+      },
+      {
+        "q": "Pro abonelik mi?",
+        "a": "Hayır. Pro, Google Play üzerinden tek seferlik bir satın almadır; bir kez başlatabileceğin 7 günlük ücretsiz denemesi vardır. Satın almazsan ücretsiz sürüm çalışmaya devam eder, ayarların saklı kalır."
+      },
+      {
+        "q": "Hangi dilleri ve telefonları destekliyor?",
+        "a": "Kotam Android 10 ve sonrasında çalışır. Uygulama Türkçe, İngilizce, Almanca, İspanyolca, Brezilya Portekizcesi, Endonezce ve Hintçe olarak kullanılabilir; uygulamanın dilini telefonunun dilinden ayrı seçebilirsin."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Sorun ya da önerin mi var?",
+    "body": "Kotam’ı bağımsız bir geliştirici yapıyor. Bize yaz; yazdığını bir insan okur."
+  },
+  "footer": {
+    "tagline": "Android için mobil veri takibi. Verilerin telefonunda kalır.",
+    "privacy": "Gizlilik politikası",
+    "contact": "İletişim",
+    "rights": "Android ve Google Play, Google LLC’nin ticari markalarıdır."
+  },
+  "notfound": {
+    "title": "Sayfa bulunamadı",
+    "body": "Böyle bir sayfa yok. Seni geri götürelim.",
+    "home": "Ana sayfaya dön"
+  }
+}
