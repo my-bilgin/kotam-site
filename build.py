@@ -18,7 +18,7 @@ SITE_URL = "https://kotam.app"
 # and the "coming soon" label becomes a real link on every page.
 PLAY_URL = ""
 # Effective date of the privacy policy. Replace the placeholder before publishing.
-EFFECTIVE_DATE = "{{TARIH}}"
+EFFECTIVE_DATE = "26.11.2026"
 CONTACT_EMAIL = "destek@kotam.app"
 # App screenshots: static/assets/screens/<lang>/{summary,plans}.webp (540x1212). Swap the files
 # for the final store screenshots; the language code is the i18n file name (tr, en, pt-BR, ...).
