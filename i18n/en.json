@@ -209,9 +209,9 @@
     "title": "Real screens, straight from the phone.",
     "body": "No mock-ups: this is Kotam on Android, in light theme. Dark theme and Material You colours follow your phone.",
     "summary": "Summary — what’s left, days to renewal and today’s budget",
-    "summary_alt": "Screenshot of Kotam’s Summary screen: 39.99 GB left of 40 GB, renews in 6 days, daily budget 3.33 GB, rollover data in use.",
+    "summary_alt": "Screenshot of Kotam’s Summary screen: data left in the period, days until renewal, daily budget, the plan in use, mobile and Wi-Fi totals and the daily usage chart.",
     "plans": "Plans — main plan, add-ons and rollover data",
-    "plans_alt": "Screenshot of Kotam’s Plans screen with the main plan and a rollover data add-on marked “In use”."
+    "plans_alt": "Screenshot of Kotam’s Plans screen: the main plan and the add-ons, each with its used and remaining data, and which one is in use."
   },
   "privacy": {
     "kicker": "Privacy",

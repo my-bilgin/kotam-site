@@ -1,342 +1,340 @@
 {
-  "_status": "UNTRANSLATED",
-  "_note": "Copy of en.json. Translate every value (keep keys, HTML tags and “Kotam” unchanged), then delete _status and _note.",
   "meta": {
-    "title": "Kotam — See where your mobile data goes",
-    "description": "Kotam tracks your mobile data on Android: plans, add-ons, rollover data and per-app usage. No internet permission, no ads, no account. Your data never leaves your phone.",
-    "og_alt": "Kotam logo with the line: See where your mobile data goes"
+    "title": "Kotam — Sieh, wohin dein mobiles Datenvolumen geht",
+    "description": "Kotam behält dein mobiles Datenvolumen auf Android im Blick: Tarif, Zusatzpakete, mitgenommenes Datenvolumen und Verbrauch pro App. Ohne Internetberechtigung, ohne Werbung, ohne Konto. Deine Daten verlassen nie dein Handy.",
+    "og_alt": "Kotam-Logo mit dem Satz: Sieh, wohin dein mobiles Datenvolumen geht"
   },
   "nav": {
-    "features": "Features",
-    "privacy": "Privacy",
-    "pro": "Free & Pro",
+    "features": "Funktionen",
+    "privacy": "Datenschutz",
+    "pro": "Gratis & Pro",
     "faq": "FAQ",
-    "language": "Language",
-    "skip": "Skip to content",
-    "home": "Kotam home"
+    "language": "Sprache",
+    "skip": "Zum Inhalt springen",
+    "home": "Kotam Startseite"
   },
   "cta": {
-    "soon": "Coming soon on Google Play",
-    "live": "Get it on Google Play",
-    "secondary": "See what it does"
+    "soon": "Bald bei Google Play",
+    "live": "Jetzt bei Google Play",
+    "secondary": "Das kann die App"
   },
   "hero": {
-    "eyebrow": "Mobile data tracker for Android",
-    "title": "See where your <em>data</em> goes.",
-    "lead": "Your carrier tells you what’s left. Kotam shows you which app used it, on which day, from which plan — and none of it ever leaves your phone.",
+    "eyebrow": "Datenverbrauch im Blick – für Android",
+    "title": "Sieh, wohin deine <em>Daten</em> gehen.",
+    "lead": "Dein Anbieter sagt dir, wie viel noch übrig ist. Kotam zeigt dir, welche App es verbraucht hat, an welchem Tag und aus welchem Tarif – und nichts davon verlässt jemals dein Handy.",
     "chips": [
-      "No internet permission",
-      "No ads",
-      "No account",
+      "Keine Internetberechtigung",
+      "Keine Werbung",
+      "Kein Konto",
       "Android 10+"
     ]
   },
   "mock": {
-    "alt": "Illustration of Kotam’s Summary screen: 12.3 GB left of 20 GB, renews in 9 days, daily budget 1.37 GB.",
-    "summary": "Summary",
-    "period": "This period · Nov 1 – Nov 21",
-    "left": "Data left",
-    "renews_on": "Renews Dec 1",
-    "amount": "12.3 GB",
-    "total": "/ 20.00 GB",
-    "renews_in": "Renews in",
-    "days": "9 days",
-    "budget": "Daily budget",
-    "budget_v": "1.37 GB",
-    "in_use": "In use now",
-    "main_plan": "Main plan",
-    "mobile": "Mobile",
-    "mobile_v": "7.7 GB",
-    "wifi": "Wi-Fi",
-    "wifi_v": "48.2 GB",
-    "this_period": "This period",
-    "connected": "Connected: Home",
-    "daily": "Daily usage",
+    "alt": "Illustration der Übersicht in Kotam: 12,3 GB von 20 GB übrig, Erneuerung in 9 Tagen, Tagesbudget 1,37 GB.",
+    "summary": "Übersicht",
+    "period": "Dieser Zeitraum · 1.–21. Nov.",
+    "left": "Restvolumen",
+    "renews_on": "Erneuert am 1. Dez.",
+    "amount": "12,3 GB",
+    "total": "/ 20,00 GB",
+    "renews_in": "Erneuert in",
+    "days": "9 Tagen",
+    "budget": "Tagesbudget",
+    "budget_v": "1,37 GB",
+    "in_use": "Jetzt aktiv",
+    "main_plan": "Haupttarif",
+    "mobile": "Mobil",
+    "mobile_v": "7,7 GB",
+    "wifi": "WLAN",
+    "wifi_v": "48,2 GB",
+    "this_period": "Dieser Zeitraum",
+    "connected": "Verbunden: Zuhause",
+    "daily": "Tagesverbrauch",
     "tabs": [
-      "Summary",
+      "Übersicht",
       "Apps",
-      "Wi-Fi",
-      "Plans"
+      "WLAN",
+      "Tarife"
     ],
-    "plans_alt": "Illustration of the Plans screen with a main plan, rollover data and a weekend add-on.",
-    "addons": "Add-ons",
-    "rollover": "Rollover data",
-    "rollover_note": "Rolled over from last period · deleted at renewal",
-    "in_use_badge": "In use",
-    "rollover_fig": "1.2 GB / 3.00 GB",
-    "rollover_left": "1.80 GB left",
-    "main_fig": "6.5 GB / 15.00 GB",
-    "main_left": "8.50 GB left",
-    "addon_name": "Weekend pass",
-    "addon_note": "Add-on · starts Saturday",
-    "addon_fig": "0 B / 2.00 GB",
-    "addon_left": "2.00 GB left",
-    "apps_alt": "Illustration of the Apps screen listing how much mobile data each app used this period.",
+    "plans_alt": "Illustration der Tarif-Ansicht mit Haupttarif, mitgenommenem Datenvolumen und einem Wochenend-Paket.",
+    "addons": "Zusatzpakete",
+    "rollover": "Mitgenommenes Datenvolumen",
+    "rollover_note": "Aus dem letzten Zeitraum · verfällt bei Erneuerung",
+    "in_use_badge": "Aktiv",
+    "rollover_fig": "1,2 GB / 3,00 GB",
+    "rollover_left": "1,80 GB übrig",
+    "main_fig": "6,5 GB / 15,00 GB",
+    "main_left": "8,50 GB übrig",
+    "addon_name": "Wochenend-Paket",
+    "addon_note": "Zusatzpaket · ab Samstag",
+    "addon_fig": "0 B / 2,00 GB",
+    "addon_left": "2,00 GB übrig",
+    "apps_alt": "Illustration der App-Ansicht: wie viel mobile Daten jede App in diesem Zeitraum verbraucht hat.",
     "apps_title": "Apps",
     "filters": [
-      "Mobile",
-      "Wi-Fi",
-      "Background",
-      "All"
+      "Mobil",
+      "WLAN",
+      "Hintergrund",
+      "Alle"
     ],
     "apps": [
       {
         "n": "Video",
-        "v": "3.1 GB",
-        "s": "Mobile 3.1 GB · Wi-Fi 21 GB"
+        "v": "3,1 GB",
+        "s": "Mobil 3,1 GB · WLAN 21 GB"
       },
       {
-        "n": "Social",
-        "v": "1.9 GB",
-        "s": "Mobile 1.9 GB · background 34%"
+        "n": "Social Media",
+        "v": "1,9 GB",
+        "s": "Mobil 1,9 GB · Hintergrund 34 %"
       },
       {
-        "n": "Music",
-        "v": "1.2 GB",
-        "s": "Mobile 1.2 GB · Wi-Fi 4.0 GB"
+        "n": "Musik",
+        "v": "1,2 GB",
+        "s": "Mobil 1,2 GB · WLAN 4,0 GB"
       },
       {
-        "n": "Maps",
+        "n": "Karten",
         "v": "840 MB",
-        "s": "Mobile 840 MB · Wi-Fi 12 MB"
+        "s": "Mobil 840 MB · WLAN 12 MB"
       },
       {
         "n": "Browser",
         "v": "660 MB",
-        "s": "Mobile 660 MB · Wi-Fi 6.3 GB"
+        "s": "Mobil 660 MB · WLAN 6,3 GB"
       }
     ],
-    "wifi_alt": "Illustration of Wi-Fi usage split by network: Home, Office and Café.",
+    "wifi_alt": "Illustration des WLAN-Verbrauchs nach Netz: Zuhause, Büro und Café.",
     "nets": [
       {
-        "n": "Home",
-        "v": "38.6 GB"
+        "n": "Zuhause",
+        "v": "38,6 GB"
       },
       {
-        "n": "Office",
-        "v": "8.4 GB"
+        "n": "Büro",
+        "v": "8,4 GB"
       },
       {
         "n": "Café",
-        "v": "1.2 GB"
+        "v": "1,2 GB"
       }
     ],
-    "surf_alt": "Illustration of the home-screen widget, the quick settings tile and the notification, each showing the data left.",
-    "w_left": "left",
-    "w_pct": "39%",
-    "w_detail": "9 days · Main plan",
-    "tile": "Data left",
-    "tile_v": "12.3 GB left",
-    "notif_title": "Main plan: 80% used",
-    "notif_body": "4.0 GB left · renews in 9 days",
-    "now": "now",
+    "surf_alt": "Illustration von Widget, Schnelleinstellungs-Kachel und Benachrichtigung, die jeweils das Restvolumen zeigen.",
+    "w_left": "übrig",
+    "w_pct": "39 %",
+    "w_detail": "9 Tage · Haupttarif",
+    "tile": "Restvolumen",
+    "tile_v": "12,3 GB übrig",
+    "notif_title": "Haupttarif: 80 % verbraucht",
+    "notif_body": "4,0 GB übrig · Erneuerung in 9 Tagen",
+    "now": "jetzt",
     "status_num": "12"
   },
   "where": {
-    "kicker": "Where it went",
-    "title": "“You have 12.3 GB left” is only half the story.",
-    "body": "Kotam reads the usage figures Android already keeps for every app and lines them up with your plan. You see what’s left — and exactly what ate the rest.",
-    "used": "Used this period",
-    "remaining": "Left",
-    "remaining_v": "12.3 GB"
+    "kicker": "Wohin es ging",
+    "title": "„Noch 12,3 GB übrig“ ist nur die halbe Wahrheit.",
+    "body": "Kotam liest die Verbrauchswerte, die Android ohnehin für jede App speichert, und gleicht sie mit deinem Tarif ab. So siehst du, was übrig ist – und was genau den Rest verbraucht hat.",
+    "used": "Verbraucht in diesem Zeitraum",
+    "remaining": "Übrig",
+    "remaining_v": "12,3 GB"
   },
   "features": {
-    "kicker": "Features",
-    "title": "Everything about your quota, on one screen.",
+    "kicker": "Funktionen",
+    "title": "Alles über dein Datenvolumen auf einen Blick.",
     "plans": {
-      "title": "Your plan, your add-ons, your rollover data",
-      "body": "Enter your main plan once. Add daily, weekly, gift or app-specific add-ons as you buy them. Kotam knows which one is being used right now and what each has left.",
+      "title": "Tarif, Zusatzpakete und mitgenommenes Datenvolumen",
+      "body": "Gib deinen Haupttarif einmal ein. Tages-, Wochen-, Geschenk- oder App-Pakete fügst du hinzu, sobald du sie buchst. Kotam weiß, welches Paket gerade verbraucht wird und wie viel in jedem noch steckt.",
       "points": [
-        "<strong>Rollover data:</strong> what you didn’t use last period is added to this one — and you choose whether it’s spent first or last.",
-        "<strong>Days left and daily budget:</strong> how much you can use each day and still make it to renewal.",
-        "<strong>Run-out forecast:</strong> know early if you’ll run dry before the period ends."
+        "<strong>Mitgenommenes Datenvolumen:</strong> Was du im letzten Zeitraum nicht verbraucht hast, kommt zu diesem dazu – und du entscheidest, ob es zuerst oder zuletzt verbraucht wird.",
+        "<strong>Resttage und Tagesbudget:</strong> wie viel du pro Tag verbrauchen kannst, um bis zur Erneuerung auszukommen.",
+        "<strong>Prognose:</strong> Du erfährst früh, ob dein Volumen vor Ende des Zeitraums aufgebraucht ist."
       ]
     },
     "apps": {
-      "title": "Every app, every day",
-      "body": "See how much each app used on mobile and on Wi-Fi, and how much of that happened in the background. Tap any day on the chart to see what happened.",
+      "title": "Jede App, jeden Tag",
+      "body": "Sieh, wie viel jede App mobil und im WLAN verbraucht hat und wie viel davon im Hintergrund lief. Tippe im Diagramm auf einen Tag, um zu sehen, was passiert ist.",
       "points": [
-        "<strong>History from day one:</strong> Android hands over roughly the last 90 days, so charts don’t start empty.",
-        "<strong>Silent spenders:</strong> a list of apps you never opened that used data anyway."
+        "<strong>Verlauf ab dem ersten Tag:</strong> Android liefert etwa die letzten 90 Tage mit, die Diagramme sind also nicht leer.",
+        "<strong>Stille Verbraucher:</strong> eine Liste der Apps, die du nie geöffnet hast und die trotzdem Daten verbraucht haben."
       ]
     },
     "wifi": {
-      "title": "Wi-Fi too, network by network",
-      "body": "Mobile data isn’t the only thing with a cap. Kotam counts Wi-Fi as well and can split it by network — home, office, a hotspot you share.",
+      "title": "Auch WLAN – Netz für Netz",
+      "body": "Nicht nur mobile Daten haben ein Limit. Kotam zählt auch das WLAN und kann es nach Netz aufteilen – Zuhause, Büro, ein geteilter Hotspot.",
       "points": [
-        "<strong>Per-network totals</strong> with your own names for each network.",
-        "<strong>Optional network history</strong> that keeps recording while the app is closed. Off by default."
+        "<strong>Summen pro Netz</strong> mit deinen eigenen Namen für jedes Netz.",
+        "<strong>Optionaler Netzwerkverlauf</strong>, der auch bei geschlossener App weiter aufzeichnet. Standardmäßig aus."
       ]
     },
     "surfaces": {
-      "title": "The number you need, where you look",
-      "body": "You shouldn’t have to open an app to know how much data is left.",
+      "title": "Die Zahl, die du brauchst – dort, wo du hinschaust",
+      "body": "Du solltest keine App öffnen müssen, um zu wissen, wie viel Volumen noch übrig ist.",
       "points": [
-        "<strong>Home-screen widget:</strong> a small one for free, a larger one with today’s usage and daily budget in Pro.",
-        "<strong>Quick settings tile:</strong> data left, one swipe away.",
-        "<strong>Persistent notification:</strong> data left in the notification shade; Pro adds per-plan rows and the forecast.",
-        "<strong>Status-bar number (Pro):</strong> the gigabytes left, always visible at the top of the screen."
+        "<strong>Widget:</strong> ein kleines gratis, ein größeres mit heutigem Verbrauch und Tagesbudget in Pro.",
+        "<strong>Schnelleinstellungs-Kachel:</strong> das Restvolumen, nur einmal Wischen entfernt.",
+        "<strong>Dauerhafte Benachrichtigung:</strong> das Restvolumen in der Benachrichtigungsleiste; Pro ergänzt Zeilen pro Paket und die Prognose.",
+        "<strong>Zahl in der Statusleiste (Pro):</strong> die verbleibenden Gigabyte, immer sichtbar oben am Bildschirm."
       ]
     },
-    "grid_title": "And the details that make it stick",
+    "grid_title": "Und die Details, die den Unterschied machen",
     "grid": [
       {
-        "t": "Alerts before it’s gone",
-        "d": "A notification at 80% and 100% of a plan, and when your current pace will empty it before renewal."
+        "t": "Warnung, bevor es knapp wird",
+        "d": "Eine Benachrichtigung bei 80 % und 100 % eines Pakets – und wenn dein aktuelles Tempo es vor der Erneuerung aufbraucht."
       },
       {
-        "t": "Limits per app and per network",
-        "d": "Set a mobile limit for one app or a cap for one Wi-Fi network and get told when it’s reached."
+        "t": "Limits pro App und pro Netz",
+        "d": "Setze ein mobiles Limit für eine App oder eine Obergrenze für ein WLAN-Netz und lass dich benachrichtigen, wenn es erreicht ist."
       },
       {
-        "t": "Sudden-spike alert",
-        "d": "Hear about it when an app suddenly starts using far more data than usual."
+        "t": "Warnung bei Verbrauchsspitzen",
+        "d": "Du erfährst es, wenn eine App plötzlich viel mehr Daten verbraucht als sonst."
       },
       {
-        "t": "Period history and plan advice",
-        "d": "Look back over past periods and see whether your plan is too big, too small or about right."
+        "t": "Verlauf und Tarifempfehlung",
+        "d": "Blick zurück auf frühere Zeiträume – und ob dein Tarif zu groß, zu klein oder genau richtig ist."
       },
       {
-        "t": "Usage by hour",
-        "d": "A heat map of when your data is actually spent across the hours of the day."
+        "t": "Verbrauch nach Tageszeit",
+        "d": "Eine Heatmap zeigt, zu welchen Stunden deine Daten tatsächlich verbraucht werden."
       },
       {
-        "t": "Backup and CSV export",
-        "d": "Back up and restore by hand for free. Pro adds scheduled backups to a folder you pick, plus CSV export."
+        "t": "Sicherung und CSV-Export",
+        "d": "Manuell sichern und wiederherstellen ist gratis. Pro ergänzt automatische Sicherungen in einen Ordner deiner Wahl und den CSV-Export."
       }
     ]
   },
   "shots": {
-    "kicker": "In the app",
-    "title": "Real screens, straight from the phone.",
-    "body": "No mock-ups: this is Kotam on Android, in light theme. Dark theme and Material You colours follow your phone.",
-    "summary": "Summary — what’s left, days to renewal and today’s budget",
-    "summary_alt": "Screenshot of Kotam’s Summary screen: 39.99 GB left of 40 GB, renews in 6 days, daily budget 3.33 GB, rollover data in use.",
-    "plans": "Plans — main plan, add-ons and rollover data",
-    "plans_alt": "Screenshot of Kotam’s Plans screen with the main plan and a rollover data add-on marked “In use”."
+    "kicker": "In der App",
+    "title": "Echte Screens, direkt vom Handy.",
+    "body": "Keine Mock-ups: So sieht Kotam auf Android aus, hier im hellen Design. Dunkles Design und Material-You-Farben richten sich nach deinem Handy.",
+    "summary": "Übersicht – Restvolumen, Tage bis zur Erneuerung und Tagesbudget",
+    "summary_alt": "Screenshot der Übersicht in Kotam: Restvolumen im Zeitraum, Tage bis zur Erneuerung, Tagesbudget, aktives Paket, Summen für Mobil und WLAN sowie das Diagramm zum Tagesverbrauch.",
+    "plans": "Tarife – Haupttarif, Zusatzpakete und mitgenommenes Datenvolumen",
+    "plans_alt": "Screenshot der Tarif-Ansicht in Kotam: Haupttarif und Zusatzpakete mit verbrauchtem und verbleibendem Volumen – und welches Paket gerade aktiv ist."
   },
   "privacy": {
-    "kicker": "Privacy",
-    "title": "It can’t send your data anywhere. Literally.",
-    "body": "Kotam doesn’t ask Android for the internet permission. Without it an app cannot open a network connection — so your usage history, your network names and your plans stay on your phone, and nobody else gets a copy. Not even us.",
+    "kicker": "Datenschutz",
+    "title": "Kotam kann deine Daten nirgendwohin senden. Buchstäblich.",
+    "body": "Kotam fragt Android nicht nach der Internetberechtigung. Ohne sie kann eine App keine Netzwerkverbindung aufbauen – dein Verbrauchsverlauf, deine Netznamen und deine Tarife bleiben auf deinem Handy, und niemand sonst bekommt eine Kopie. Auch wir nicht.",
     "facts": [
       {
-        "t": "No internet permission",
-        "d": "The app cannot go online. This is enforced by Android, not promised by us."
+        "t": "Keine Internetberechtigung",
+        "d": "Die App kann nicht online gehen. Das erzwingt Android – es ist kein bloßes Versprechen von uns."
       },
       {
-        "t": "No ads, no analytics",
-        "d": "No ad, analytics, crash-reporting or social components are built in."
+        "t": "Keine Werbung, keine Analyse",
+        "d": "Keine Werbe-, Analyse-, Absturzbericht- oder Social-Media-Komponenten eingebaut."
       },
       {
-        "t": "No account",
-        "d": "Nothing to sign up for, no e-mail to give, no profile to delete."
+        "t": "Kein Konto",
+        "d": "Keine Registrierung, keine E-Mail-Adresse, kein Profil, das man löschen müsste."
       },
       {
-        "t": "Your files, your choice",
-        "d": "Backups and CSV exports are written only to the place you choose."
+        "t": "Deine Dateien, deine Wahl",
+        "d": "Sicherungen und CSV-Exporte landen nur dort, wo du es festlegst."
       }
     ],
-    "perm_title": "What it asks for, and why",
+    "perm_title": "Welche Berechtigungen – und warum",
     "perms": [
       {
-        "t": "Usage access — required",
-        "d": "To read the per-app data amounts Android keeps. Messages, screen content and browsing history are never read."
+        "t": "Nutzungszugriff – erforderlich",
+        "d": "Um die Datenmengen pro App zu lesen, die Android speichert. Nachrichten, Bildschirminhalte und Browserverlauf werden nie gelesen."
       },
       {
-        "t": "Location — optional",
-        "d": "Android only reveals the name of the connected Wi-Fi network to apps with this permission. It’s used to split usage by network; your GPS location is not taken or recorded."
+        "t": "Standort – optional",
+        "d": "Android verrät den Namen des verbundenen WLANs nur Apps mit dieser Berechtigung. Er wird genutzt, um den Verbrauch nach Netz aufzuteilen; dein GPS-Standort wird weder abgefragt noch gespeichert."
       },
       {
-        "t": "Notifications — optional",
-        "d": "For plan alerts and the persistent notification."
+        "t": "Benachrichtigungen – optional",
+        "d": "Für Paket-Warnungen und die dauerhafte Benachrichtigung."
       }
     ],
-    "link": "Read the full privacy policy"
+    "link": "Vollständige Datenschutzerklärung lesen"
   },
   "pro": {
-    "kicker": "Free & Pro",
-    "title": "Tracking is free. Convenience and analysis are Pro.",
-    "body": "Pro is a one-time purchase — no subscription. Try all of it free for 7 days; when the trial ends, nothing is deleted and the free version keeps working.",
-    "free_title": "Free",
-    "free_sub": "Everything you need to keep track",
+    "kicker": "Gratis & Pro",
+    "title": "Mitzählen ist gratis. Komfort und Analyse gibt’s mit Pro.",
+    "body": "Pro ist ein einmaliger Kauf – kein Abo. Teste alles 7 Tage gratis; wenn der Test endet, wird nichts gelöscht und die Gratisversion läuft weiter.",
+    "free_title": "Gratis",
+    "free_sub": "Alles, was du zum Mitzählen brauchst",
     "free": [
-      "Main plan, add-ons and rollover data",
-      "Data left, days left, daily budget and run-out forecast",
-      "Per-app usage on mobile and Wi-Fi, with daily history",
-      "Wi-Fi usage by network",
-      "Small home-screen widget",
-      "Quick settings tile",
-      "Persistent notification with data left",
-      "Plan alerts at 80% and 100%",
-      "Manual backup and restore"
+      "Haupttarif, Zusatzpakete und mitgenommenes Datenvolumen",
+      "Restvolumen, Resttage, Tagesbudget und Prognose",
+      "Verbrauch pro App, mobil und im WLAN, mit Tagesverlauf",
+      "WLAN-Verbrauch nach Netz",
+      "Kleines Widget",
+      "Schnelleinstellungs-Kachel",
+      "Dauerhafte Benachrichtigung mit Restvolumen",
+      "Paket-Warnungen bei 80 % und 100 %",
+      "Manuelle Sicherung und Wiederherstellung"
     ],
     "pro_title": "Pro",
-    "pro_sub": "One-time purchase · 7-day free trial",
+    "pro_sub": "Einmaliger Kauf · 7 Tage gratis testen",
     "pro": [
-      "Medium widget with today’s usage and daily budget",
-      "Detailed notification: plan rows, stats, forecast",
-      "Live gigabytes-left number in the status bar",
-      "Period history and plan advice",
-      "Usage by hour (heat map)",
-      "“Where did my quota go” breakdown",
-      "Mobile limits per app",
-      "Limits per Wi-Fi network",
-      "Sudden-spike alert",
-      "Comparison with your carrier’s figure",
-      "Correcting a past period",
-      "Scheduled automatic backup",
-      "CSV export"
+      "Mittleres Widget mit heutigem Verbrauch und Tagesbudget",
+      "Ausführliche Benachrichtigung: Paketzeilen, Statistik, Prognose",
+      "Live-Zahl der verbleibenden Gigabyte in der Statusleiste",
+      "Verlauf früherer Zeiträume und Tarifempfehlung",
+      "Verbrauch nach Tageszeit (Heatmap)",
+      "„Wohin gingen meine Daten?“-Aufschlüsselung",
+      "Mobile Limits pro App",
+      "Limits pro WLAN-Netz",
+      "Warnung bei Verbrauchsspitzen",
+      "Abgleich mit dem Wert deines Anbieters",
+      "Korrektur eines vergangenen Zeitraums",
+      "Automatische Sicherung nach Zeitplan",
+      "CSV-Export"
     ],
-    "note": "Prices will be shown on Google Play."
+    "note": "Preise siehst du bei Google Play."
   },
   "faq": {
-    "kicker": "Questions",
-    "title": "Frequently asked",
+    "kicker": "Fragen",
+    "title": "Häufige Fragen",
     "items": [
       {
-        "q": "Will the numbers match my carrier’s?",
-        "a": "Closely, but not always exactly. Kotam’s figures are estimates built from the usage statistics Android keeps on your phone; your carrier measures on its own network and may round or time things differently. Treat your carrier’s figure as the final word for billing. In Pro you can enter the carrier’s figure and see how the two compare."
+        "q": "Stimmen die Zahlen mit denen meines Anbieters überein?",
+        "a": "Weitgehend, aber nicht immer exakt. Die Werte von Kotam sind Schätzungen aus den Nutzungsstatistiken, die Android auf deinem Handy speichert; dein Anbieter misst in seinem eigenen Netz und rundet oder zählt zeitlich womöglich anders. Für die Abrechnung gilt der Wert deines Anbieters. Mit Pro kannst du ihn eingeben und beide Werte vergleichen."
       },
       {
-        "q": "Why does it need Usage access?",
-        "a": "Android only shows per-app data usage to apps you’ve granted Usage access. It’s the one required permission. It’s used to read data amounts and when apps were last opened — never messages, screen content or browsing history."
+        "q": "Wozu braucht die App den Nutzungszugriff?",
+        "a": "Android zeigt den Datenverbrauch pro App nur Apps, denen du den Nutzungszugriff erlaubt hast. Es ist die einzige erforderliche Berechtigung. Gelesen werden damit Datenmengen und wann Apps zuletzt geöffnet wurden – nie Nachrichten, Bildschirminhalte oder der Browserverlauf."
       },
       {
-        "q": "Why does it ask for location?",
-        "a": "Only to read the name of the Wi-Fi network you’re connected to — Android treats that name as location information. Your GPS location is not taken or recorded. The permission is optional: without it Wi-Fi is still counted in total, just not split by network."
+        "q": "Warum fragt Kotam nach dem Standort?",
+        "a": "Nur um den Namen des verbundenen WLANs zu lesen – Android behandelt diesen Namen als Standortinformation. Dein GPS-Standort wird weder abgefragt noch gespeichert. Die Berechtigung ist optional: Ohne sie wird WLAN trotzdem insgesamt gezählt, nur nicht nach Netz aufgeteilt."
       },
       {
-        "q": "Does it drain the battery?",
-        "a": "It isn’t designed to. Kotam reads statistics Android already collects instead of watching your traffic, and does its checks in short scheduled background runs. Instant Wi-Fi tracking, which keeps a service running, is optional."
+        "q": "Belastet die App den Akku?",
+        "a": "Dafür ist sie nicht gebaut. Kotam liest Statistiken, die Android ohnehin sammelt, statt deinen Datenverkehr zu beobachten, und prüft in kurzen, geplanten Hintergrund-Durchläufen. Die sofortige WLAN-Erfassung, für die ein Dienst dauerhaft läuft, ist optional."
       },
       {
-        "q": "How do I delete my data?",
-        "a": "Uninstall the app, or tap Apps → Kotam → Storage → Clear data in your phone’s settings. Everything is gone. Backup and CSV files you created are yours to delete. We have nothing to delete on our side, because no data ever reaches us."
+        "q": "Wie lösche ich meine Daten?",
+        "a": "Deinstalliere die App oder tippe in den Einstellungen deines Handys auf Apps → Kotam → Speicher → Daten löschen. Dann ist alles weg. Sicherungs- und CSV-Dateien, die du erstellt hast, löschst du selbst. Bei uns gibt es nichts zu löschen, weil nie Daten bei uns ankommen."
       },
       {
-        "q": "Is Pro a subscription?",
-        "a": "No. Pro is a one-time purchase through Google Play, with a 7-day free trial you can start once. If you don’t buy, the free version keeps working and your settings are kept."
+        "q": "Ist Pro ein Abo?",
+        "a": "Nein. Pro ist ein einmaliger Kauf über Google Play, mit einem 7-tägigen Gratistest, den du einmal starten kannst. Kaufst du nicht, läuft die Gratisversion weiter und deine Einstellungen bleiben erhalten."
       },
       {
-        "q": "Which languages and phones are supported?",
-        "a": "Kotam runs on Android 10 and later. The app is available in Turkish, English, German, Spanish, Brazilian Portuguese, Indonesian and Hindi, and you can pick the app’s language separately from your phone’s."
+        "q": "Welche Sprachen und Handys werden unterstützt?",
+        "a": "Kotam läuft ab Android 10. Die App gibt es auf Türkisch, Englisch, Deutsch, Spanisch, brasilianischem Portugiesisch, Indonesisch und Hindi – und du kannst die App-Sprache unabhängig von der Sprache deines Handys wählen."
       }
     ]
   },
   "contact": {
-    "title": "Questions or feedback?",
-    "body": "Kotam is made by an independent developer. Write to us — a person will read it."
+    "title": "Fragen oder Feedback?",
+    "body": "Kotam wird von einem unabhängigen Entwickler gemacht. Schreib uns – ein Mensch liest es."
   },
   "footer": {
-    "tagline": "Mobile data tracker for Android. Your data stays on your phone.",
-    "privacy": "Privacy policy",
-    "contact": "Contact",
-    "rights": "Android and Google Play are trademarks of Google LLC."
+    "tagline": "Datenverbrauch im Blick – für Android. Deine Daten bleiben auf deinem Handy.",
+    "privacy": "Datenschutzerklärung",
+    "contact": "Kontakt",
+    "rights": "Android und Google Play sind Marken von Google LLC."
   },
   "notfound": {
-    "title": "Page not found",
-    "body": "This page doesn’t exist. Let’s get you back.",
-    "home": "Go to the home page"
+    "title": "Seite nicht gefunden",
+    "body": "Diese Seite gibt es nicht. Wir bringen dich zurück.",
+    "home": "Zur Startseite"
   }
 }

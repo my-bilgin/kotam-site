@@ -249,3 +249,9 @@ h1 em{font-style:normal;background:linear-gradient(90deg,var(--blue-b),var(--orc
 .shot img{width:100%;height:auto;border-radius:clamp(17px,4.6vw,31px)}
 .shot figcaption{margin-top:16px;color:var(--muted);font-size:.93rem;line-height:1.45;text-wrap:balance}
 @media(min-width:700px){.shot:nth-child(2){margin-top:56px}}
+
+/* narrow screens + scripts */
+.legend b{white-space:nowrap;padding-left:6px}
+@media(max-width:400px){.legend{gap:10px 14px;font-size:.9rem}}
+/* Devanagari: letter-spacing breaks the joined headline stroke */
+:lang(hi) :is(h1,h2,h3,h4,.kicker,.eyebrow,.brand){letter-spacing:0}

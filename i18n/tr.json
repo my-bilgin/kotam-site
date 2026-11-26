@@ -209,9 +209,9 @@
     "title": "Gerçek ekranlar, doğrudan telefondan.",
     "body": "Taslak değil: Android’de çalışan Kotam, açık temada. Koyu tema ve Material You renkleri telefonuna uyar.",
     "summary": "Özet — kalan veri, yenilenmeye kalan gün ve günlük bütçe",
-    "summary_alt": "Kotam’ın Özet ekranının görüntüsü: 40 GB’ın 39,99 GB’ı kaldı, 6 gün sonra yenilenir, günlük bütçe 3,33 GB, şu an devreden veri kullanılıyor.",
+    "summary_alt": "Kotam’ın Özet ekranının görüntüsü: dönemde kalan veri, yenilenmeye kalan gün, günlük bütçe, şu an düşülen paket, mobil ve Wi-Fi toplamları ve günlük kullanım grafiği.",
     "plans": "Paketler — ana paket, ek paketler ve devreden internet",
-    "plans_alt": "Kotam’ın Paketler ekranının görüntüsü: ana paket ve “Kullanılıyor” olarak işaretli devreden veri paketi."
+    "plans_alt": "Kotam’ın Paketler ekranının görüntüsü: ana paket ve ek paketler; her birinin kullanılan ve kalan verisi ile hangisinin kullanıldığı."
   },
   "privacy": {
     "kicker": "Gizlilik",
